@@ -21,9 +21,6 @@
   - 女仆召唤
 - 材质包：
   - 女仆餐厅
-  - mezz gui
-  - curios 脚
-  - wisp的jei
 - 澄净花园挑战的验证：使用全虚空世界预设，保留所有结构，去除所有地形
   - [GLDYM/All-Void: Make every dimension become void, inspired by Carpet Sky Addition](https://github.com/GLDYM/All-Void) 
   - 特征：很多可以通过手搓源方块的材料都不可用，需要通过世界交互或合成获取
@@ -42,7 +39,6 @@
   - 柠檬、菠萝、椰子、橄榄、薄荷少tag
 - crn display 与 crn 不兼容：考虑降级crn
 - crn的导航仪在特定设备上无法正确渲染：待 beta2测试，考虑降级crn
-- 服务端日式生菜卷无法合成：Tag 问题，待 beta2测试
 - 签到配置爆炸了
 
 ## 任务
