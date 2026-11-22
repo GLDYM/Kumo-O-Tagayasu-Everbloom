@@ -470,7 +470,7 @@
             "side": "CLIENT"
         },
         "maid-restaurant": {
-            "update_strategy": "NONE"
+            "update_strategy": "LATEST"
         },
         "liubai": {
             "side": "CLIENT"
