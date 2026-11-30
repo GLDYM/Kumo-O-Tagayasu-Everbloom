@@ -127,10 +127,6 @@
         "fastspawner": {
             "side": "CLIENT"
         },
-        "quit-or-not": {
-            "side": "CLIENT",
-            "update_strategy": "NONE"
-        },
         "better-title-screen": {
             "side": "CLIENT"
         },
@@ -183,8 +179,7 @@
             "side": "CLIENT"
         },
         "narcissus-farewell": {
-            "side": "BOTH",
-            "update_strategy": "NONE"
+            "side": "BOTH"
         },
         "alternate-current": {
             "side": "BOTH"
@@ -280,8 +275,7 @@
             "side": "BOTH"
         },
         "irisshaders": {
-            "side": "CLIENT",
-            "update_strategy": "LATEST"
+            "side": "CLIENT"
         },
         "irons-spells-n-spellbooks": {
             "side": "BOTH"
@@ -380,12 +374,10 @@
             "side": "BOTH"
         },
         "sodium": {
-            "side": "CLIENT",
-            "update_strategy": "LATEST"
+            "side": "CLIENT"
         },
         "sodium-extra": {
-            "side": "CLIENT",
-            "update_strategy": "LATEST"
+            "side": "CLIENT"
         },
         "mechanical-millstone": {
             "side": "BOTH"
@@ -397,8 +389,7 @@
             "side": "CLIENT"
         },
         "reeses-sodium-options": {
-            "side": "CLIENT",
-            "update_strategy": "LATEST"
+            "side": "CLIENT"
         },
         "create-blocks-bogies": {
             "side": "BOTH"
@@ -468,10 +459,7 @@
         },
         "spyglass-astronomy-neoforge": {
             "side": "CLIENT"
-        },
-        "maid-restaurant": {
-            "update_strategy": "LATEST"
-        },
+        }
         "liubai": {
             "side": "CLIENT"
         },
