@@ -13128,6 +13128,246 @@
             ]
         },
         {
+            "pakku_id": "tkCX1P6yEfVOsvnG",
+            "pakku_links": [
+                "mV0Bj0udtZJqhpcm"
+            ],
+            "type": "RESOURCE_PACK",
+            "side": "CLIENT",
+            "slug": {
+                "curseforge": "mandalas-gui-add-ons",
+                "modrinth": "mandalas-gui-add-ons"
+            },
+            "name": {
+                "curseforge": "Mandala's GUI - Add-Ons",
+                "modrinth": "Mandala's GUI - Add-Ons"
+            },
+            "id": {
+                "curseforge": "969681",
+                "modrinth": "9pOcPPyd"
+            },
+            "files": [
+                {
+                    "type": "curseforge",
+                    "file_name": "MandalasGUI_AddOn+DarkModded_V7.1.zip",
+                    "mc_versions": [
+                        "1.21",
+                        "1.21.8",
+                        "1.21.5",
+                        "1.21.4",
+                        "1.21.1",
+                        "1.21.6",
+                        "1.21.3",
+                        "1.21.7",
+                        "1.21.2",
+                        "1.21.9",
+                        "1.21.10",
+                        "1.21.11"
+                    ],
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/8611/963/MandalasGUI_AddOn+DarkModded_V7.1.zip",
+                    "id": "8611963",
+                    "parent_id": "969681",
+                    "hashes": {
+                        "sha1": "60f7bfeb081b3799876647bf939ce16a15a98801",
+                        "md5": "85f321e044003415a495e0c039d1f251"
+                    },
+                    "required_dependencies": [
+                        "664719"
+                    ],
+                    "size": 2590922,
+                    "date_published": "2026-08-09T20:42:19.157Z"
+                },
+                {
+                    "type": "modrinth",
+                    "file_name": "MandalasGUI_AddOn+DarkModded_V5.0.zip",
+                    "mc_versions": [
+                        "1.20.1",
+                        "1.20.2",
+                        "1.20.3",
+                        "1.20.4",
+                        "1.20.5",
+                        "1.20.6",
+                        "1.21",
+                        "1.21.1",
+                        "1.21.2",
+                        "1.21.3",
+                        "1.21.4",
+                        "1.21.5"
+                    ],
+                    "loaders": [
+                        "minecraft"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/9pOcPPyd/versions/JDVEpE0I/MandalasGUI_AddOn+DarkModded_V5.0.zip",
+                    "id": "JDVEpE0I",
+                    "parent_id": "9pOcPPyd",
+                    "hashes": {
+                        "sha512": "340097547dd798e74ad3234a73109a5e251f65a81bff85643ba9f01f300392010887391f880ec59adb0d04b9cbda8de2370d481ae69ef53d2c6f49d1bd388878",
+                        "sha1": "b1f33f612c32155a13cdc9bf0a1b992416775b55"
+                    },
+                    "required_dependencies": [],
+                    "size": 1455493,
+                    "date_published": "2025-12-17T19:10:58.007541Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "hjuAB4M3HuyIdpPj",
+            "pakku_links": [
+                "mV0Bj0udtZJqhpcm"
+            ],
+            "type": "RESOURCE_PACK",
+            "side": "CLIENT",
+            "slug": {
+                "curseforge": "mandalas-gui-compats-fixes",
+                "modrinth": "mandalas-gui-compats-fixes"
+            },
+            "name": {
+                "curseforge": "Mandala's GUI - Compats & Fixes",
+                "modrinth": "Mandala's GUI - Compats & Fixes"
+            },
+            "id": {
+                "curseforge": "1685604",
+                "modrinth": "1ISqhkfM"
+            },
+            "files": [
+                {
+                    "type": "curseforge",
+                    "file_name": "Mandala-s-GUI-Compats-Fixes-1.3.6.zip",
+                    "mc_versions": [
+                        "1.21.1"
+                    ],
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/9865/978/Mandala-s-GUI-Compats-Fixes-1.3.6.zip",
+                    "id": "9865978",
+                    "parent_id": "1685604",
+                    "hashes": {
+                        "sha1": "ed4a1f3e966bd39783c94603fb477d2c1cb895b5",
+                        "md5": "f2e6e1e3a689db1599dca9ef3f7c7cce"
+                    },
+                    "required_dependencies": [
+                        "664719"
+                    ],
+                    "size": 990550,
+                    "date_published": "2026-11-28T09:48:02.143Z"
+                },
+                {
+                    "type": "modrinth",
+                    "file_name": "Mandala's GUI - Compats & Fixes 1.3.6.zip",
+                    "mc_versions": [
+                        "1.20.1",
+                        "1.21.1"
+                    ],
+                    "loaders": [
+                        "minecraft"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/1ISqhkfM/versions/277c9pHs/Mandala's GUI - Compats & Fixes 1.3.6.zip",
+                    "id": "277c9pHs",
+                    "parent_id": "1ISqhkfM",
+                    "hashes": {
+                        "sha512": "d544c70c968205c0e79e7f4e978acebe2ffc12a0e69e116f1f6669877c8665b5bd0e80fe7b2512ee7605592a7204aae913685167a4e128a62ffd04c3bd98d729",
+                        "sha1": "ed4a1f3e966bd39783c94603fb477d2c1cb895b5"
+                    },
+                    "required_dependencies": [
+                        "h6zxsNVF"
+                    ],
+                    "size": 990550,
+                    "date_published": "2026-11-28T09:50:06.823719Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "mV0Bj0udtZJqhpcm",
+            "type": "RESOURCE_PACK",
+            "side": "CLIENT",
+            "slug": {
+                "curseforge": "mandalas-gui-dark-mode",
+                "modrinth": "mandalas-gui-dark-mode"
+            },
+            "name": {
+                "curseforge": "Mandala's GUI - Dark mode",
+                "modrinth": "Mandala's GUI - Dark mode"
+            },
+            "id": {
+                "curseforge": "664719",
+                "modrinth": "h6zxsNVF"
+            },
+            "files": [
+                {
+                    "type": "curseforge",
+                    "file_name": "MandalasGUI+Dakmode_1.21.8_v3.1.zip",
+                    "mc_versions": [
+                        "1.21.2-Snapshot",
+                        "1.21.6-snapshot",
+                        "1.21.8",
+                        "1.21.5",
+                        "1.21.4",
+                        "1.21.5-Snapshot",
+                        "1.21.1",
+                        "1.21.6",
+                        "1.21.3",
+                        "1.21.7",
+                        "1.21.4-Snapshot",
+                        "1.21.2",
+                        "1.21.9",
+                        "1.21.10",
+                        "1.21.11"
+                    ],
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/8605/130/MandalasGUI+Dakmode_1.21.8_v3.1.zip",
+                    "id": "8605130",
+                    "parent_id": "664719",
+                    "hashes": {
+                        "sha1": "6475c078d1d306f5ec6eb84bb180d014168b8097",
+                        "md5": "747731adc9466dfbf55e0802ab28a24b"
+                    },
+                    "required_dependencies": [],
+                    "size": 727474,
+                    "date_published": "2026-08-08T22:17:16.387Z"
+                },
+                {
+                    "type": "modrinth",
+                    "file_name": "MandalasGUI+Dakmode_1.21.6_v2.1.zip",
+                    "mc_versions": [
+                        "1.20.1",
+                        "1.20.2",
+                        "1.20.3",
+                        "1.20.4",
+                        "1.20.5",
+                        "1.20.6",
+                        "1.21",
+                        "1.21.1",
+                        "1.21.10",
+                        "1.21.11",
+                        "1.21.2",
+                        "1.21.3",
+                        "1.21.4",
+                        "1.21.5",
+                        "1.21.6",
+                        "1.21.7",
+                        "1.21.8",
+                        "1.21.9"
+                    ],
+                    "loaders": [
+                        "minecraft"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/h6zxsNVF/versions/Z2ajDlEE/MandalasGUI+Dakmode_1.21.6_v2.1.zip",
+                    "id": "Z2ajDlEE",
+                    "parent_id": "h6zxsNVF",
+                    "hashes": {
+                        "sha512": "cdfa5ab9fbda8986385b5e94338df86f80ba50b14d5a84c2b0a44477a012d846c784bc6edbe9ec04eff8acc659da8eb8f5dc51f72cbdfd653ba9d0cee24852f7",
+                        "sha1": "f1ab13b8b0ddf2130aff86f100dbf1f83a76ba66"
+                    },
+                    "required_dependencies": [],
+                    "size": 726042,
+                    "date_published": "2025-12-17T18:52:55.410390Z"
+                }
+            ]
+        },
+        {
             "pakku_id": "KbaOx8yeZSYxyyhE",
             "type": "RESOURCE_PACK",
             "side": "CLIENT",
