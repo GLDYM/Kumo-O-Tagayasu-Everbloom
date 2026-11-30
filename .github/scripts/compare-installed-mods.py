@@ -42,6 +42,18 @@ def _normalize(name: str) -> str:
     return name.strip().lower()
 
 
+def _match_key(name: str) -> str:
+    """Collapse CurseForge/Modrinth separator differences ('+' vs '-') for matching."""
+    return _normalize(name).replace("+", "").replace("-", "")
+
+
+def _index_by_match_key(file_names: set[str]) -> dict[str, set[str]]:
+    index: dict[str, set[str]] = {}
+    for name in file_names:
+        index.setdefault(_match_key(name), set()).add(name)
+    return index
+
+
 def main() -> int:
     if len(sys.argv) != 5:
         print(
@@ -102,21 +114,34 @@ def main() -> int:
     missing_client: list[str] = []
     version_mismatch: list[str] = []
 
-    for label, expected_files in both_projects:
-        server_match = sorted(expected_files & server_files)
-        client_match = sorted(expected_files & client_files)
+    server_index = _index_by_match_key(server_files)
+    client_index = _index_by_match_key(client_files)
 
-        if not server_match and not client_match:
+    for label, expected_files in both_projects:
+        expected_keys = {_match_key(name) for name in expected_files}
+        server_match = sorted(
+            {name for key in expected_keys for name in server_index.get(key, ())}
+        )
+        client_match = sorted(
+            {name for key in expected_keys for name in client_index.get(key, ())}
+        )
+
+        # Compare canonical names so CurseForge's "-" and Modrinth's "+" variants of
+        # the same jar are not reported as a version mismatch.
+        server_keys = {_match_key(name) for name in server_match}
+        client_keys = {_match_key(name) for name in client_match}
+
+        if not server_keys and not client_keys:
             continue
-        if not server_match:
+        if not server_keys:
             missing_server.append(f"{label}: client has {client_match[0]}")
             continue
-        if not client_match:
+        if not client_keys:
             missing_client.append(f"{label}: server has {server_match[0]}")
             continue
-        if server_match[0] != client_match[0]:
+        if server_keys != client_keys:
             version_mismatch.append(
-                f"{label}: server={server_match[0]} client={client_match[0]}"
+                f"{label}: server={', '.join(server_match)} client={', '.join(client_match)}"
             )
 
     print("Installed BOTH mod comparison summary")
