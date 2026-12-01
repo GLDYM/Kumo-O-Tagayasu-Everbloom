@@ -8626,57 +8626,47 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "flerovium-neoforge-1.21.1-1.2.1-all.jar",
+                    "file_name": "flerovium-neoforge-1.21.1-1.2.0-all.jar",
                     "mc_versions": [
-                        "1.21.11",
-                        "1.21.10",
-                        "1.21.9",
-                        "1.21.8",
-                        "1.21.7",
-                        "1.21.6",
-                        "1.21.5",
-                        "1.21.4",
-                        "1.21.3",
-                        "1.21.2",
                         "1.21.1"
                     ],
                     "loaders": [
                         "neoforge"
                     ],
-                    "release_type": "beta",
-                    "url": "https://cdn.modrinth.com/data/4Rh1Mobu/versions/Qb7RuLp3/flerovium-neoforge-1.21.1-1.2.1-all.jar",
-                    "id": "Qb7RuLp3",
+                    "release_type": "alpha",
+                    "url": "https://cdn.modrinth.com/data/4Rh1Mobu/versions/PHD5rYo3/flerovium-neoforge-1.21.1-1.2.0-all.jar",
+                    "id": "PHD5rYo3",
                     "parent_id": "4Rh1Mobu",
                     "hashes": {
-                        "sha512": "b9528b75ee30b589c8955426e45370486865a213dd68ad8d97464e77a80f41a2bddec2c24f3e21a873b84a6f5da78062b45c044e65b3f2cf7c5523170963b365",
-                        "sha1": "d2b939556fec04a6da6e517a5e857e6dabe9e364"
+                        "sha512": "b19e348d01ab4c059b5a5277b4e7caea828a9e2e7d49871ae3a0c495d76a473865126fa6a10a6044f67742221fb3dd1ff25fffc0c85eacac8a52a95adc37824f",
+                        "sha1": "09917774048af0ebf7f4d2293f281bfcd3df2fdb"
                     },
                     "required_dependencies": [],
-                    "size": 194063,
-                    "date_published": "2026-11-25T14:16:57.869812Z"
+                    "size": 194016,
+                    "date_published": "2026-09-26T06:26:06.524787Z"
                 },
                 {
                     "type": "curseforge",
-                    "file_name": "flerovium-neoforge-1.21.1-1.2.1-all.jar",
+                    "file_name": "flerovium-neoforge-1.21.1-1.2.0-all.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
                     "loaders": [
                         "neoforge"
                     ],
-                    "release_type": "beta",
-                    "url": "https://edge.forgecdn.net/files/9810/57/flerovium-neoforge-1.21.1-1.2.1-all.jar",
-                    "id": "9810057",
+                    "release_type": "alpha",
+                    "url": "https://edge.forgecdn.net/files/8978/392/flerovium-neoforge-1.21.1-1.2.0-all.jar",
+                    "id": "8978392",
                     "parent_id": "1142875",
                     "hashes": {
-                        "sha1": "d2b939556fec04a6da6e517a5e857e6dabe9e364",
-                        "md5": "bad80f1720829d23fecd043d8498044c"
+                        "sha1": "09917774048af0ebf7f4d2293f281bfcd3df2fdb",
+                        "md5": "4eb644418af0a0e1ac2d23e5c3eb8908"
                     },
                     "required_dependencies": [
                         "394468"
                     ],
-                    "size": 194063,
-                    "date_published": "2026-11-25T14:16:14.763Z"
+                    "size": 194016,
+                    "date_published": "2026-09-26T06:24:58.100Z"
                 }
             ]
         },

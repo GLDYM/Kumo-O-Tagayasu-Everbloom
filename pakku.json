@@ -395,6 +395,10 @@
             "side": "CLIENT",
             "update_strategy": "NONE"
         },
+        "flerovium": {
+            "side": "CLIENT",
+            "update_strategy": "NONE"
+        },
         "create-blocks-bogies": {
             "side": "BOTH"
         },
