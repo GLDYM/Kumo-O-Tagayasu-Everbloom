@@ -3033,6 +3033,7 @@
             "id": {
                 "curseforge": "1715758"
             },
+            "update_strategy": "NONE",
             "files": [
                 {
                     "type": "curseforge",
@@ -7559,19 +7560,16 @@
             ]
         },
         {
-            "pakku_id": "KonxCBuZ9aNlB4my",
+            "pakku_id": "Hs7NZbtMicoENbJM",
             "type": "MOD",
             "side": "BOTH",
             "slug": {
-                "curseforge": "f-sweep",
                 "modrinth": "f-sweep"
             },
             "name": {
-                "curseforge": "F-Sweep",
                 "modrinth": "F-Sweep"
             },
             "id": {
-                "curseforge": "1469993",
                 "modrinth": "OA3VHt4p"
             },
             "files": [
@@ -7595,27 +7593,6 @@
                     "required_dependencies": [],
                     "size": 215434,
                     "date_published": "2026-12-26T16:04:21.048908Z"
-                },
-                {
-                    "type": "curseforge",
-                    "file_name": "fsweep-neoforge-1.21.1-1.5.0.jar",
-                    "mc_versions": [
-                        "1.21.1"
-                    ],
-                    "loaders": [
-                        "neoforge"
-                    ],
-                    "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/7855/396/fsweep-neoforge-1.21.1-1.5.0.jar",
-                    "id": "7855396",
-                    "parent_id": "1469993",
-                    "hashes": {
-                        "sha1": "1e1ff6be36fb51860d947bda0e43c6735bedb9fe",
-                        "md5": "8256a601dceb9a8ed9910e2190ded3ee"
-                    },
-                    "required_dependencies": [],
-                    "size": 119134,
-                    "date_published": "2026-04-01T10:08:06.817Z"
                 }
             ]
         },
