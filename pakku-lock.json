@@ -1602,7 +1602,8 @@
         {
             "pakku_id": "lScRn9S5sEXpMoOS",
             "pakku_links": [
-                "a99IfYjGaF5nvZhC"
+                "a99IfYjGaF5nvZhC",
+                "Sh7X9mjERy5ekhYW"
             ],
             "type": "MOD",
             "side": "BOTH",
@@ -3017,6 +3018,42 @@
                     "required_dependencies": [],
                     "size": 210569,
                     "date_published": "2026-04-14T09:29:40.223893Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "Sh7X9mjERy5ekhYW",
+            "type": "MOD",
+            "slug": {
+                "curseforge": "compixel"
+            },
+            "name": {
+                "curseforge": "CompixelUI"
+            },
+            "id": {
+                "curseforge": "1715758"
+            },
+            "files": [
+                {
+                    "type": "curseforge",
+                    "file_name": "compixel-neoforge-1.21.1-0.3.4.jar",
+                    "mc_versions": [
+                        "1.21.1"
+                    ],
+                    "loaders": [
+                        "neoforge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/10602/477/compixel-neoforge-1.21.1-0.3.4.jar",
+                    "id": "10602477",
+                    "parent_id": "1715758",
+                    "hashes": {
+                        "sha1": "f8421c8e45d2e0c45ef915ed7aec2f92b3029d56",
+                        "md5": "b70da432a67e583c1a55acd35753d90d"
+                    },
+                    "required_dependencies": [],
+                    "size": 39821286,
+                    "date_published": "2026-12-25T15:22:53.540Z"
                 }
             ]
         },
