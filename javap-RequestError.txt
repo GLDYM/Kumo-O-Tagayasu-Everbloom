@@ -1,0 +1,100 @@
+﻿Picked up JAVA_TOOL_OPTIONS: -Duser.language=en
+Compiled from "Http.kt"
+public final class teksturepako.pakku.api.http.RequestError extends teksturepako.pakku.api.actions.errors.ActionError {
+  private final io.ktor.client.statement.HttpResponse response;
+
+  private final java.lang.String body;
+
+  private final java.lang.String rawMessage;
+
+  public teksturepako.pakku.api.http.RequestError(io.ktor.client.statement.HttpResponse, java.lang.String);
+    Code:
+         0: aload_1
+         1: ldc           #10                 // String response
+         3: invokestatic  #16                 // Method kotlin/jvm/internal/Intrinsics.checkNotNullParameter:(Ljava/lang/Object;Ljava/lang/String;)V
+         6: aload_0
+         7: invokespecial #19                 // Method teksturepako/pakku/api/actions/errors/ActionError."<init>":()V
+        10: aload_0
+        11: aload_1
+        12: putfield      #22                 // Field response:Lio/ktor/client/statement/HttpResponse;
+        15: aload_0
+        16: aload_2
+        17: putfield      #26                 // Field body:Ljava/lang/String;
+        20: aload_0
+        21: aload_0
+        22: checkcast     #4                  // class teksturepako/pakku/api/actions/errors/ActionError
+        25: iconst_2
+        26: anewarray     #28                 // class java/lang/Object
+        29: astore_3
+        30: aload_3
+        31: iconst_0
+        32: new           #30                 // class java/lang/StringBuilder
+        35: dup
+        36: invokespecial #31                 // Method java/lang/StringBuilder."<init>":()V
+        39: ldc           #33                 // String Error: (
+        41: invokevirtual #37                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+        44: aload_0
+        45: getfield      #22                 // Field response:Lio/ktor/client/statement/HttpResponse;
+        48: invokevirtual #43                 // Method io/ktor/client/statement/HttpResponse.getCall:()Lio/ktor/client/call/HttpClientCall;
+        51: invokevirtual #49                 // Method io/ktor/client/call/HttpClientCall.getRequest:()Lio/ktor/client/request/HttpRequest;
+        54: invokeinterface #55,  1           // InterfaceMethod io/ktor/client/request/HttpRequest.getUrl:()Lio/ktor/http/Url;
+        59: invokevirtual #61                 // Method io/ktor/http/Url.getHost:()Ljava/lang/String;
+        62: invokevirtual #37                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+        65: ldc           #63                 // String ) HTTP request
+        67: invokevirtual #37                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+        70: invokevirtual #66                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+        73: aastore
+        74: aload_3
+        75: iconst_1
+        76: new           #30                 // class java/lang/StringBuilder
+        79: dup
+        80: invokespecial #31                 // Method java/lang/StringBuilder."<init>":()V
+        83: ldc           #68                 // String returned
+        85: invokevirtual #37                 // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+        88: aload_0
+        89: getfield      #22                 // Field response:Lio/ktor/client/statement/HttpResponse;
+        92: invokevirtual #72                 // Method io/ktor/client/statement/HttpResponse.getStatus:()Lio/ktor/http/HttpStatusCode;
+        95: invokevirtual #75                 // Method java/lang/StringBuilder.append:(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+        98: invokevirtual #66                 // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+       101: aastore
+       102: aload_3
+       103: iconst_0
+       104: iconst_0
+       105: bipush        6
+       107: aconst_null
+       108: invokestatic  #79                 // Method teksturepako/pakku/api/actions/errors/ActionError.message$default:(Lteksturepako/pakku/api/actions/errors/ActionError;[Ljava/lang/Object;ZIILjava/lang/Object;)Ljava/lang/String;
+       111: putfield      #82                 // Field rawMessage:Ljava/lang/String;
+       114: return
+
+  public teksturepako.pakku.api.http.RequestError(io.ktor.client.statement.HttpResponse, java.lang.String, int, kotlin.jvm.internal.DefaultConstructorMarker);
+    Code:
+         0: iload_3
+         1: iconst_2
+         2: iand
+         3: ifeq          8
+         6: aconst_null
+         7: astore_2
+         8: aload_0
+         9: aload_1
+        10: aload_2
+        11: invokespecial #87                 // Method "<init>":(Lio/ktor/client/statement/HttpResponse;Ljava/lang/String;)V
+        14: return
+
+  public final io.ktor.client.statement.HttpResponse getResponse();
+    Code:
+         0: aload_0
+         1: getfield      #22                 // Field response:Lio/ktor/client/statement/HttpResponse;
+         4: areturn
+
+  public final java.lang.String getBody();
+    Code:
+         0: aload_0
+         1: getfield      #26                 // Field body:Ljava/lang/String;
+         4: areturn
+
+  public java.lang.String getRawMessage();
+    Code:
+         0: aload_0
+         1: getfield      #82                 // Field rawMessage:Ljava/lang/String;
+         4: areturn
+}

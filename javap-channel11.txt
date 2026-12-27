@@ -1,0 +1,764 @@
+﻿Picked up JAVA_TOOL_OPTIONS: -Duser.language=en
+Compiled from "Fetch.kt"
+final class teksturepako.pakku.api.actions.fetch.FetchKt$fetch$2$tryFetch$fetchChannel$1$1 extends kotlin.coroutines.jvm.internal.SuspendLambda implements kotlin.jvm.functions.Function2<kotlinx.coroutines.CoroutineScope, kotlin.coroutines.Continuation<? super kotlin.Unit>, java.lang.Object> {
+  java.lang.Object L$0;
+
+  java.lang.Object L$1;
+
+  java.lang.Object L$2;
+
+  java.lang.Object L$3;
+
+  java.lang.Object L$4;
+
+  java.lang.Object L$5;
+
+  int label;
+
+  final teksturepako.pakku.api.projects.ProjectFile $projectFile;
+
+  final teksturepako.pakku.api.data.LockFile $lockFile;
+
+  final teksturepako.pakku.api.data.ConfigFile $configFile;
+
+  final java.nio.file.Path $outputDir;
+
+  final kotlin.jvm.functions.Function2<teksturepako.pakku.api.actions.errors.ActionError, kotlin.coroutines.Continuation<? super kotlin.Unit>, java.lang.Object> $onError;
+
+  final kotlinx.atomicfu.AtomicLong $totalBytes;
+
+  final int $retryNumber;
+
+  final kotlinx.coroutines.channels.ProducerScope<com.github.michaelbull.result.Result<? extends kotlin.Triple<? extends java.nio.file.Path, teksturepako.pakku.api.projects.ProjectFile, byte[]>, teksturepako.pakku.api.projects.ProjectFile>> $$this$produce;
+
+  final kotlinx.atomicfu.AtomicLong $completedBytes;
+
+  final kotlin.jvm.functions.Function3<java.lang.Long, java.lang.Long, kotlin.coroutines.Continuation<? super kotlin.Unit>, java.lang.Object> $onProgress;
+
+  teksturepako.pakku.api.actions.fetch.FetchKt$fetch$2$tryFetch$fetchChannel$1$1(teksturepako.pakku.api.projects.ProjectFile, teksturepako.pakku.api.data.LockFile, teksturepako.pakku.api.data.ConfigFile, java.nio.file.Path, kotlin.jvm.functions.Function2<? super teksturepako.pakku.api.actions.errors.ActionError, ? super kotlin.coroutines.Continuation<? super kotlin.Unit>, ? extends java.lang.Object>, kotlinx.atomicfu.AtomicLong, int, kotlinx.coroutines.channels.ProducerScope<? super com.github.michaelbull.result.Result<? extends kotlin.Triple<? extends java.nio.file.Path, teksturepako.pakku.api.projects.ProjectFile, byte[]>, teksturepako.pakku.api.projects.ProjectFile>>, kotlinx.atomicfu.AtomicLong, kotlin.jvm.functions.Function3<? super java.lang.Long, ? super java.lang.Long, ? super kotlin.coroutines.Continuation<? super kotlin.Unit>, ? extends java.lang.Object>, kotlin.coroutines.Continuation<? super teksturepako.pakku.api.actions.fetch.FetchKt$fetch$2$tryFetch$fetchChannel$1$1>);
+    Code:
+         0: aload_0
+         1: aload_1
+         2: putfield      #14                 // Field $projectFile:Lteksturepako/pakku/api/projects/ProjectFile;
+         5: aload_0
+         6: aload_2
+         7: putfield      #18                 // Field $lockFile:Lteksturepako/pakku/api/data/LockFile;
+        10: aload_0
+        11: aload_3
+        12: putfield      #22                 // Field $configFile:Lteksturepako/pakku/api/data/ConfigFile;
+        15: aload_0
+        16: aload         4
+        18: putfield      #26                 // Field $outputDir:Ljava/nio/file/Path;
+        21: aload_0
+        22: aload         5
+        24: putfield      #30                 // Field $onError:Lkotlin/jvm/functions/Function2;
+        27: aload_0
+        28: aload         6
+        30: putfield      #34                 // Field $totalBytes:Lkotlinx/atomicfu/AtomicLong;
+        33: aload_0
+        34: iload         7
+        36: putfield      #38                 // Field $retryNumber:I
+        39: aload_0
+        40: aload         8
+        42: putfield      #42                 // Field $$this$produce:Lkotlinx/coroutines/channels/ProducerScope;
+        45: aload_0
+        46: aload         9
+        48: putfield      #45                 // Field $completedBytes:Lkotlinx/atomicfu/AtomicLong;
+        51: aload_0
+        52: aload         10
+        54: putfield      #49                 // Field $onProgress:Lkotlin/jvm/functions/Function3;
+        57: aload_0
+        58: iconst_2
+        59: aload         11
+        61: invokespecial #52                 // Method kotlin/coroutines/jvm/internal/SuspendLambda."<init>":(ILkotlin/coroutines/Continuation;)V
+        64: return
+
+  public final java.lang.Object invokeSuspend(java.lang.Object);
+    Code:
+         0: invokestatic  #116                // Method kotlin/coroutines/intrinsics/IntrinsicsKt.getCOROUTINE_SUSPENDED:()Ljava/lang/Object;
+         3: astore        12
+         5: aload_0
+         6: getfield      #119                // Field label:I
+         9: tableswitch   { // 0 to 9
+
+                       0: 64
+
+                       1: 175
+
+                       2: 271
+
+                       3: 371
+
+                       4: 495
+
+                       5: 656
+
+                       6: 794
+
+                       7: 924
+
+                       8: 1074
+
+                       9: 1249
+                 default: 1302
+            }
+        64: aload_1
+        65: invokestatic  #125                // Method kotlin/ResultKt.throwOnFailure:(Ljava/lang/Object;)V
+        68: aload_0
+        69: getfield      #14                 // Field $projectFile:Lteksturepako/pakku/api/projects/ProjectFile;
+        72: aload_0
+        73: getfield      #18                 // Field $lockFile:Lteksturepako/pakku/api/data/LockFile;
+        76: invokevirtual #131                // Method teksturepako/pakku/api/projects/ProjectFile.getParentProject:(Lteksturepako/pakku/api/data/LockFile;)Lteksturepako/pakku/api/projects/Project;
+        79: dup
+        80: ifnonnull     88
+        83: pop
+        84: getstatic     #137                // Field kotlin/Unit.INSTANCE:Lkotlin/Unit;
+        87: areturn
+        88: astore_2
+        89: aload_0
+        90: getfield      #14                 // Field $projectFile:Lteksturepako/pakku/api/projects/ProjectFile;
+        93: aload_2
+        94: aload_0
+        95: getfield      #22                 // Field $configFile:Lteksturepako/pakku/api/data/ConfigFile;
+        98: aload_0
+        99: getfield      #26                 // Field $outputDir:Ljava/nio/file/Path;
+       102: invokevirtual #141                // Method teksturepako/pakku/api/projects/ProjectFile.getPath:(Lteksturepako/pakku/api/projects/Project;Lteksturepako/pakku/api/data/ConfigFile;Ljava/nio/file/Path;)Ljava/nio/file/Path;
+       105: astore_3
+       106: aload_3
+       107: ifnull        121
+       110: aload_3
+       111: aload_0
+       112: getfield      #26                 // Field $outputDir:Ljava/nio/file/Path;
+       115: invokestatic  #147                // Method teksturepako/pakku/io/SecurityKt.isWithinBounds:(Ljava/nio/file/Path;Ljava/nio/file/Path;)Z
+       118: ifne          201
+       121: aload_0
+       122: getfield      #30                 // Field $onError:Lkotlin/jvm/functions/Function2;
+       125: new           #149                // class teksturepako/pakku/io/IllegalPath
+       128: dup
+       129: aload_0
+       130: getfield      #14                 // Field $projectFile:Lteksturepako/pakku/api/projects/ProjectFile;
+       133: invokevirtual #153                // Method teksturepako/pakku/api/projects/ProjectFile.getFileName:()Ljava/lang/String;
+       136: invokespecial #156                // Method teksturepako/pakku/io/IllegalPath."<init>":(Ljava/lang/String;)V
+       139: aload_0
+       140: aload_0
+       141: aload_2
+       142: invokestatic  #161                // Method kotlin/coroutines/jvm/internal/SpillingKt.nullOutSpilledVariable:(Ljava/lang/Object;)Ljava/lang/Object;
+       145: putfield      #163                // Field L$0:Ljava/lang/Object;
+       148: aload_0
+       149: aload_3
+       150: invokestatic  #161                // Method kotlin/coroutines/jvm/internal/SpillingKt.nullOutSpilledVariable:(Ljava/lang/Object;)Ljava/lang/Object;
+       153: putfield      #165                // Field L$1:Ljava/lang/Object;
+       156: aload_0
+       157: iconst_1
+       158: putfield      #119                // Field label:I
+       161: invokeinterface #169,  3          // InterfaceMethod kotlin/jvm/functions/Function2.invoke:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+       166: dup
+       167: aload         12
+       169: if_acmpne     196
+       172: aload         12
+       174: areturn
+       175: aload_0
+       176: getfield      #165                // Field L$1:Ljava/lang/Object;
+       179: checkcast     #171                // class java/nio/file/Path
+       182: astore_3
+       183: aload_0
+       184: getfield      #163                // Field L$0:Ljava/lang/Object;
+       187: checkcast     #173                // class teksturepako/pakku/api/projects/Project
+       190: astore_2
+       191: aload_1
+       192: invokestatic  #125                // Method kotlin/ResultKt.throwOnFailure:(Ljava/lang/Object;)V
+       195: aload_1
+       196: pop
+       197: getstatic     #137                // Field kotlin/Unit.INSTANCE:Lkotlin/Unit;
+       200: areturn
+       201: aload_3
+       202: iconst_0
+       203: anewarray     #175                // class java/nio/file/LinkOption
+       206: dup
+       207: arraylength
+       208: invokestatic  #181                // Method java/util/Arrays.copyOf:([Ljava/lang/Object;I)[Ljava/lang/Object;
+       211: checkcast     #183                // class "[Ljava/nio/file/LinkOption;"
+       214: invokestatic  #189                // Method java/nio/file/Files.exists:(Ljava/nio/file/Path;[Ljava/nio/file/LinkOption;)Z
+       217: ifeq          297
+       220: aload_0
+       221: getfield      #30                 // Field $onError:Lkotlin/jvm/functions/Function2;
+       224: new           #191                // class teksturepako/pakku/api/actions/errors/AlreadyExists
+       227: dup
+       228: aload_3
+       229: invokevirtual #196                // Method java/lang/Object.toString:()Ljava/lang/String;
+       232: invokespecial #197                // Method teksturepako/pakku/api/actions/errors/AlreadyExists."<init>":(Ljava/lang/String;)V
+       235: aload_0
+       236: aload_0
+       237: aload_2
+       238: invokestatic  #161                // Method kotlin/coroutines/jvm/internal/SpillingKt.nullOutSpilledVariable:(Ljava/lang/Object;)Ljava/lang/Object;
+       241: putfield      #163                // Field L$0:Ljava/lang/Object;
+       244: aload_0
+       245: aload_3
+       246: invokestatic  #161                // Method kotlin/coroutines/jvm/internal/SpillingKt.nullOutSpilledVariable:(Ljava/lang/Object;)Ljava/lang/Object;
+       249: putfield      #165                // Field L$1:Ljava/lang/Object;
+       252: aload_0
+       253: iconst_2
+       254: putfield      #119                // Field label:I
+       257: invokeinterface #169,  3          // InterfaceMethod kotlin/jvm/functions/Function2.invoke:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+       262: dup
+       263: aload         12
+       265: if_acmpne     292
+       268: aload         12
+       270: areturn
+       271: aload_0
+       272: getfield      #165                // Field L$1:Ljava/lang/Object;
+       275: checkcast     #171                // class java/nio/file/Path
+       278: astore_3
+       279: aload_0
+       280: getfield      #163                // Field L$0:Ljava/lang/Object;
+       283: checkcast     #173                // class teksturepako/pakku/api/projects/Project
+       286: astore_2
+       287: aload_1
+       288: invokestatic  #125                // Method kotlin/ResultKt.throwOnFailure:(Ljava/lang/Object;)V
+       291: aload_1
+       292: pop
+       293: getstatic     #137                // Field kotlin/Unit.INSTANCE:Lkotlin/Unit;
+       296: areturn
+       297: aload_0
+       298: getfield      #14                 // Field $projectFile:Lteksturepako/pakku/api/projects/ProjectFile;
+       301: invokevirtual #200                // Method teksturepako/pakku/api/projects/ProjectFile.getUrl:()Ljava/lang/String;
+       304: astore        4
+       306: aload         4
+       308: ifnonnull     406
+       311: aload_0
+       312: getfield      #30                 // Field $onError:Lkotlin/jvm/functions/Function2;
+       315: new           #202                // class teksturepako/pakku/api/actions/errors/NoUrl
+       318: dup
+       319: aload_0
+       320: getfield      #14                 // Field $projectFile:Lteksturepako/pakku/api/projects/ProjectFile;
+       323: invokespecial #205                // Method teksturepako/pakku/api/actions/errors/NoUrl."<init>":(Lteksturepako/pakku/api/projects/ProjectFile;)V
+       326: aload_0
+       327: aload_0
+       328: aload_2
+       329: invokestatic  #161                // Method kotlin/coroutines/jvm/internal/SpillingKt.nullOutSpilledVariable:(Ljava/lang/Object;)Ljava/lang/Object;
+       332: putfield      #163                // Field L$0:Ljava/lang/Object;
+       335: aload_0
+       336: aload_3
+       337: invokestatic  #161                // Method kotlin/coroutines/jvm/internal/SpillingKt.nullOutSpilledVariable:(Ljava/lang/Object;)Ljava/lang/Object;
+       340: putfield      #165                // Field L$1:Ljava/lang/Object;
+       343: aload_0
+       344: aload         4
+       346: invokestatic  #161                // Method kotlin/coroutines/jvm/internal/SpillingKt.nullOutSpilledVariable:(Ljava/lang/Object;)Ljava/lang/Object;
+       349: putfield      #207                // Field L$2:Ljava/lang/Object;
+       352: aload_0
+       353: iconst_3
+       354: putfield      #119                // Field label:I
+       357: invokeinterface #169,  3          // InterfaceMethod kotlin/jvm/functions/Function2.invoke:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+       362: dup
+       363: aload         12
+       365: if_acmpne     401
+       368: aload         12
+       370: areturn
+       371: aload_0
+       372: getfield      #207                // Field L$2:Ljava/lang/Object;
+       375: checkcast     #209                // class java/lang/String
+       378: astore        4
+       380: aload_0
+       381: getfield      #165                // Field L$1:Ljava/lang/Object;
+       384: checkcast     #171                // class java/nio/file/Path
+       387: astore_3
+       388: aload_0
+       389: getfield      #163                // Field L$0:Ljava/lang/Object;
+       392: checkcast     #173                // class teksturepako/pakku/api/projects/Project
+       395: astore_2
+       396: aload_1
+       397: invokestatic  #125                // Method kotlin/ResultKt.throwOnFailure:(Ljava/lang/Object;)V
+       400: aload_1
+       401: pop
+       402: getstatic     #137                // Field kotlin/Unit.INSTANCE:Lkotlin/Unit;
+       405: areturn
+       406: aload         4
+       408: aload_0
+       409: getfield      #14                 // Field $projectFile:Lteksturepako/pakku/api/projects/ProjectFile;
+       412: invokevirtual #213                // Method teksturepako/pakku/api/projects/ProjectFile.getHashes:()Ljava/util/Map;
+       415: invokestatic  #219                // Method teksturepako/pakku/api/http/HttpKt.requireHttpsWhenUnverifiable:(Ljava/lang/String;Ljava/util/Map;)Lteksturepako/pakku/api/actions/errors/ActionError;
+       418: dup
+       419: ifnull        542
+       422: astore        6
+       424: aload_0
+       425: getfield      #30                 // Field $onError:Lkotlin/jvm/functions/Function2;
+       428: astore        7
+       430: aload         6
+       432: astore        8
+       434: iconst_0
+       435: istore        9
+       437: aload         7
+       439: aload         8
+       441: aload_0
+       442: aload_0
+       443: aload_2
+       444: invokestatic  #161                // Method kotlin/coroutines/jvm/internal/SpillingKt.nullOutSpilledVariable:(Ljava/lang/Object;)Ljava/lang/Object;
+       447: putfield      #163                // Field L$0:Ljava/lang/Object;
+       450: aload_0
+       451: aload_3
+       452: invokestatic  #161                // Method kotlin/coroutines/jvm/internal/SpillingKt.nullOutSpilledVariable:(Ljava/lang/Object;)Ljava/lang/Object;
+       455: putfield      #165                // Field L$1:Ljava/lang/Object;
+       458: aload_0
+       459: aload         4
+       461: invokestatic  #161                // Method kotlin/coroutines/jvm/internal/SpillingKt.nullOutSpilledVariable:(Ljava/lang/Object;)Ljava/lang/Object;
+       464: putfield      #207                // Field L$2:Ljava/lang/Object;
+       467: aload_0
+       468: aload         8
+       470: invokestatic  #161                // Method kotlin/coroutines/jvm/internal/SpillingKt.nullOutSpilledVariable:(Ljava/lang/Object;)Ljava/lang/Object;
+       473: putfield      #221                // Field L$3:Ljava/lang/Object;
+       476: aload_0
+       477: iconst_4
+       478: putfield      #119                // Field label:I
+       481: invokeinterface #169,  3          // InterfaceMethod kotlin/jvm/functions/Function2.invoke:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+       486: dup
+       487: aload         12
+       489: if_acmpne     537
+       492: aload         12
+       494: areturn
+       495: iconst_0
+       496: istore        9
+       498: aload_0
+       499: getfield      #221                // Field L$3:Ljava/lang/Object;
+       502: checkcast     #223                // class teksturepako/pakku/api/actions/errors/ActionError
+       505: astore        8
+       507: aload_0
+       508: getfield      #207                // Field L$2:Ljava/lang/Object;
+       511: checkcast     #209                // class java/lang/String
+       514: astore        4
+       516: aload_0
+       517: getfield      #165                // Field L$1:Ljava/lang/Object;
+       520: checkcast     #171                // class java/nio/file/Path
+       523: astore_3
+       524: aload_0
+       525: getfield      #163                // Field L$0:Ljava/lang/Object;
+       528: checkcast     #173                // class teksturepako/pakku/api/projects/Project
+       531: astore_2
+       532: aload_1
+       533: invokestatic  #125                // Method kotlin/ResultKt.throwOnFailure:(Ljava/lang/Object;)V
+       536: aload_1
+       537: pop
+       538: getstatic     #137                // Field kotlin/Unit.INSTANCE:Lkotlin/Unit;
+       541: areturn
+       542: pop
+       543: aload_0
+       544: getfield      #34                 // Field $totalBytes:Lkotlinx/atomicfu/AtomicLong;
+       547: astore        5
+       549: aload_0
+       550: getfield      #14                 // Field $projectFile:Lteksturepako/pakku/api/projects/ProjectFile;
+       553: invokevirtual #227                // Method teksturepako/pakku/api/projects/ProjectFile.getSize:()I
+       556: i2l
+       557: lstore        6
+       559: iconst_0
+       560: istore        8
+       562: aload         5
+       564: lload         6
+       566: invokevirtual #233                // Method kotlinx/atomicfu/AtomicLong.getAndAdd:(J)J
+       569: pop2
+       570: nop
+       571: lconst_0
+       572: invokestatic  #239                // Method kotlinx/atomicfu/AtomicFU.atomic:(J)Lkotlinx/atomicfu/AtomicLong;
+       575: astore        5
+       577: aload         4
+       579: new           #241                // class teksturepako/pakku/api/actions/fetch/FetchKt$fetch$2$tryFetch$fetchChannel$1$1$bytes$1
+       582: dup
+       583: aload_0
+       584: getfield      #45                 // Field $completedBytes:Lkotlinx/atomicfu/AtomicLong;
+       587: aload         5
+       589: aload_0
+       590: getfield      #49                 // Field $onProgress:Lkotlin/jvm/functions/Function3;
+       593: aload_0
+       594: getfield      #34                 // Field $totalBytes:Lkotlinx/atomicfu/AtomicLong;
+       597: aconst_null
+       598: invokespecial #244                // Method teksturepako/pakku/api/actions/fetch/FetchKt$fetch$2$tryFetch$fetchChannel$1$1$bytes$1."<init>":(Lkotlinx/atomicfu/AtomicLong;Lkotlinx/atomicfu/AtomicLong;Lkotlin/jvm/functions/Function3;Lkotlinx/atomicfu/AtomicLong;Lkotlin/coroutines/Continuation;)V
+       601: checkcast     #246                // class kotlin/jvm/functions/Function3
+       604: aload_0
+       605: checkcast     #248                // class kotlin/coroutines/Continuation
+       608: aload_0
+       609: aload_2
+       610: invokestatic  #161                // Method kotlin/coroutines/jvm/internal/SpillingKt.nullOutSpilledVariable:(Ljava/lang/Object;)Ljava/lang/Object;
+       613: putfield      #163                // Field L$0:Ljava/lang/Object;
+       616: aload_0
+       617: aload_3
+       618: putfield      #165                // Field L$1:Ljava/lang/Object;
+       621: aload_0
+       622: aload         4
+       624: invokestatic  #161                // Method kotlin/coroutines/jvm/internal/SpillingKt.nullOutSpilledVariable:(Ljava/lang/Object;)Ljava/lang/Object;
+       627: putfield      #207                // Field L$2:Ljava/lang/Object;
+       630: aload_0
+       631: aload         5
+       633: invokestatic  #161                // Method kotlin/coroutines/jvm/internal/SpillingKt.nullOutSpilledVariable:(Ljava/lang/Object;)Ljava/lang/Object;
+       636: putfield      #221                // Field L$3:Ljava/lang/Object;
+       639: aload_0
+       640: iconst_5
+       641: putfield      #119                // Field label:I
+       644: invokestatic  #252                // Method teksturepako/pakku/api/http/HttpKt.requestByteArray:(Ljava/lang/String;Lkotlin/jvm/functions/Function3;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+       647: dup
+       648: aload         12
+       650: if_acmpne     701
+       653: aload         12
+       655: areturn
+       656: aload_0
+       657: getfield      #221                // Field L$3:Ljava/lang/Object;
+       660: checkcast     #229                // class kotlinx/atomicfu/AtomicLong
+       663: astore        5
+       665: aload_0
+       666: getfield      #207                // Field L$2:Ljava/lang/Object;
+       669: checkcast     #209                // class java/lang/String
+       672: astore        4
+       674: aload_0
+       675: getfield      #165                // Field L$1:Ljava/lang/Object;
+       678: checkcast     #171                // class java/nio/file/Path
+       681: astore_3
+       682: aload_0
+       683: getfield      #163                // Field L$0:Ljava/lang/Object;
+       686: checkcast     #173                // class teksturepako/pakku/api/projects/Project
+       689: astore_2
+       690: aload_1
+       691: invokestatic  #125                // Method kotlin/ResultKt.throwOnFailure:(Ljava/lang/Object;)V
+       694: aload_1
+       695: checkcast     #254                // class com/github/michaelbull/result/Result
+       698: invokevirtual #257                // Method com/github/michaelbull/result/Result."unbox-impl":()Ljava/lang/Object;
+       701: invokestatic  #262                // Method com/github/michaelbull/result/GetKt."get-GZb53jc":(Ljava/lang/Object;)Ljava/lang/Object;
+       704: checkcast     #264                // class "[B"
+       707: astore        6
+       709: aload         6
+       711: ifnonnull     977
+       714: aload_0
+       715: getfield      #30                 // Field $onError:Lkotlin/jvm/functions/Function2;
+       718: new           #266                // class teksturepako/pakku/api/actions/errors/DownloadFailed
+       721: dup
+       722: aload_3
+       723: aload_0
+       724: getfield      #38                 // Field $retryNumber:I
+       727: invokespecial #269                // Method teksturepako/pakku/api/actions/errors/DownloadFailed."<init>":(Ljava/nio/file/Path;I)V
+       730: aload_0
+       731: aload_0
+       732: aload_2
+       733: invokestatic  #161                // Method kotlin/coroutines/jvm/internal/SpillingKt.nullOutSpilledVariable:(Ljava/lang/Object;)Ljava/lang/Object;
+       736: putfield      #163                // Field L$0:Ljava/lang/Object;
+       739: aload_0
+       740: aload_3
+       741: invokestatic  #161                // Method kotlin/coroutines/jvm/internal/SpillingKt.nullOutSpilledVariable:(Ljava/lang/Object;)Ljava/lang/Object;
+       744: putfield      #165                // Field L$1:Ljava/lang/Object;
+       747: aload_0
+       748: aload         4
+       750: invokestatic  #161                // Method kotlin/coroutines/jvm/internal/SpillingKt.nullOutSpilledVariable:(Ljava/lang/Object;)Ljava/lang/Object;
+       753: putfield      #207                // Field L$2:Ljava/lang/Object;
+       756: aload_0
+       757: aload         5
+       759: invokestatic  #161                // Method kotlin/coroutines/jvm/internal/SpillingKt.nullOutSpilledVariable:(Ljava/lang/Object;)Ljava/lang/Object;
+       762: putfield      #221                // Field L$3:Ljava/lang/Object;
+       765: aload_0
+       766: aload         6
+       768: invokestatic  #161                // Method kotlin/coroutines/jvm/internal/SpillingKt.nullOutSpilledVariable:(Ljava/lang/Object;)Ljava/lang/Object;
+       771: putfield      #271                // Field L$4:Ljava/lang/Object;
+       774: aload_0
+       775: bipush        6
+       777: putfield      #119                // Field label:I
+       780: invokeinterface #169,  3          // InterfaceMethod kotlin/jvm/functions/Function2.invoke:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+       785: dup
+       786: aload         12
+       788: if_acmpne     842
+       791: aload         12
+       793: areturn
+       794: aload_0
+       795: getfield      #271                // Field L$4:Ljava/lang/Object;
+       798: checkcast     #264                // class "[B"
+       801: astore        6
+       803: aload_0
+       804: getfield      #221                // Field L$3:Ljava/lang/Object;
+       807: checkcast     #229                // class kotlinx/atomicfu/AtomicLong
+       810: astore        5
+       812: aload_0
+       813: getfield      #207                // Field L$2:Ljava/lang/Object;
+       816: checkcast     #209                // class java/lang/String
+       819: astore        4
+       821: aload_0
+       822: getfield      #165                // Field L$1:Ljava/lang/Object;
+       825: checkcast     #171                // class java/nio/file/Path
+       828: astore_3
+       829: aload_0
+       830: getfield      #163                // Field L$0:Ljava/lang/Object;
+       833: checkcast     #173                // class teksturepako/pakku/api/projects/Project
+       836: astore_2
+       837: aload_1
+       838: invokestatic  #125                // Method kotlin/ResultKt.throwOnFailure:(Ljava/lang/Object;)V
+       841: aload_1
+       842: pop
+       843: aload_0
+       844: getfield      #42                 // Field $$this$produce:Lkotlinx/coroutines/channels/ProducerScope;
+       847: aload_0
+       848: getfield      #14                 // Field $projectFile:Lteksturepako/pakku/api/projects/ProjectFile;
+       851: invokestatic  #276                // Method com/github/michaelbull/result/ResultKt.Err:(Ljava/lang/Object;)Ljava/lang/Object;
+       854: invokestatic  #280                // Method com/github/michaelbull/result/Result."box-impl":(Ljava/lang/Object;)Lcom/github/michaelbull/result/Result;
+       857: aload_0
+       858: checkcast     #248                // class kotlin/coroutines/Continuation
+       861: aload_0
+       862: aload_2
+       863: invokestatic  #161                // Method kotlin/coroutines/jvm/internal/SpillingKt.nullOutSpilledVariable:(Ljava/lang/Object;)Ljava/lang/Object;
+       866: putfield      #163                // Field L$0:Ljava/lang/Object;
+       869: aload_0
+       870: aload_3
+       871: invokestatic  #161                // Method kotlin/coroutines/jvm/internal/SpillingKt.nullOutSpilledVariable:(Ljava/lang/Object;)Ljava/lang/Object;
+       874: putfield      #165                // Field L$1:Ljava/lang/Object;
+       877: aload_0
+       878: aload         4
+       880: invokestatic  #161                // Method kotlin/coroutines/jvm/internal/SpillingKt.nullOutSpilledVariable:(Ljava/lang/Object;)Ljava/lang/Object;
+       883: putfield      #207                // Field L$2:Ljava/lang/Object;
+       886: aload_0
+       887: aload         5
+       889: invokestatic  #161                // Method kotlin/coroutines/jvm/internal/SpillingKt.nullOutSpilledVariable:(Ljava/lang/Object;)Ljava/lang/Object;
+       892: putfield      #221                // Field L$3:Ljava/lang/Object;
+       895: aload_0
+       896: aload         6
+       898: invokestatic  #161                // Method kotlin/coroutines/jvm/internal/SpillingKt.nullOutSpilledVariable:(Ljava/lang/Object;)Ljava/lang/Object;
+       901: putfield      #271                // Field L$4:Ljava/lang/Object;
+       904: aload_0
+       905: bipush        7
+       907: putfield      #119                // Field label:I
+       910: invokeinterface #286,  3          // InterfaceMethod kotlinx/coroutines/channels/ProducerScope.send:(Ljava/lang/Object;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+       915: dup
+       916: aload         12
+       918: if_acmpne     972
+       921: aload         12
+       923: areturn
+       924: aload_0
+       925: getfield      #271                // Field L$4:Ljava/lang/Object;
+       928: checkcast     #264                // class "[B"
+       931: astore        6
+       933: aload_0
+       934: getfield      #221                // Field L$3:Ljava/lang/Object;
+       937: checkcast     #229                // class kotlinx/atomicfu/AtomicLong
+       940: astore        5
+       942: aload_0
+       943: getfield      #207                // Field L$2:Ljava/lang/Object;
+       946: checkcast     #209                // class java/lang/String
+       949: astore        4
+       951: aload_0
+       952: getfield      #165                // Field L$1:Ljava/lang/Object;
+       955: checkcast     #171                // class java/nio/file/Path
+       958: astore_3
+       959: aload_0
+       960: getfield      #163                // Field L$0:Ljava/lang/Object;
+       963: checkcast     #173                // class teksturepako/pakku/api/projects/Project
+       966: astore_2
+       967: aload_1
+       968: invokestatic  #125                // Method kotlin/ResultKt.throwOnFailure:(Ljava/lang/Object;)V
+       971: aload_1
+       972: pop
+       973: getstatic     #137                // Field kotlin/Unit.INSTANCE:Lkotlin/Unit;
+       976: areturn
+       977: aload_0
+       978: getfield      #14                 // Field $projectFile:Lteksturepako/pakku/api/projects/ProjectFile;
+       981: aload         6
+       983: aload_3
+       984: invokevirtual #290                // Method teksturepako/pakku/api/projects/ProjectFile.checkIntegrity:([BLjava/nio/file/Path;)Lteksturepako/pakku/api/actions/errors/ActionError;
+       987: dup
+       988: ifnull        1151
+       991: astore        8
+       993: aload_0
+       994: getfield      #30                 // Field $onError:Lkotlin/jvm/functions/Function2;
+       997: astore        9
+       999: aload         8
+      1001: astore        10
+      1003: iconst_0
+      1004: istore        11
+      1006: aload         9
+      1008: aload         10
+      1010: aload_0
+      1011: aload_0
+      1012: aload_2
+      1013: invokestatic  #161                // Method kotlin/coroutines/jvm/internal/SpillingKt.nullOutSpilledVariable:(Ljava/lang/Object;)Ljava/lang/Object;
+      1016: putfield      #163                // Field L$0:Ljava/lang/Object;
+      1019: aload_0
+      1020: aload_3
+      1021: putfield      #165                // Field L$1:Ljava/lang/Object;
+      1024: aload_0
+      1025: aload         4
+      1027: invokestatic  #161                // Method kotlin/coroutines/jvm/internal/SpillingKt.nullOutSpilledVariable:(Ljava/lang/Object;)Ljava/lang/Object;
+      1030: putfield      #207                // Field L$2:Ljava/lang/Object;
+      1033: aload_0
+      1034: aload         5
+      1036: invokestatic  #161                // Method kotlin/coroutines/jvm/internal/SpillingKt.nullOutSpilledVariable:(Ljava/lang/Object;)Ljava/lang/Object;
+      1039: putfield      #221                // Field L$3:Ljava/lang/Object;
+      1042: aload_0
+      1043: aload         6
+      1045: putfield      #271                // Field L$4:Ljava/lang/Object;
+      1048: aload_0
+      1049: aload         10
+      1051: putfield      #292                // Field L$5:Ljava/lang/Object;
+      1054: aload_0
+      1055: bipush        8
+      1057: putfield      #119                // Field label:I
+      1060: invokeinterface #169,  3          // InterfaceMethod kotlin/jvm/functions/Function2.invoke:(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+      1065: dup
+      1066: aload         12
+      1068: if_acmpne     1134
+      1071: aload         12
+      1073: areturn
+      1074: iconst_0
+      1075: istore        11
+      1077: aload_0
+      1078: getfield      #292                // Field L$5:Ljava/lang/Object;
+      1081: checkcast     #223                // class teksturepako/pakku/api/actions/errors/ActionError
+      1084: astore        10
+      1086: aload_0
+      1087: getfield      #271                // Field L$4:Ljava/lang/Object;
+      1090: checkcast     #264                // class "[B"
+      1093: astore        6
+      1095: aload_0
+      1096: getfield      #221                // Field L$3:Ljava/lang/Object;
+      1099: checkcast     #229                // class kotlinx/atomicfu/AtomicLong
+      1102: astore        5
+      1104: aload_0
+      1105: getfield      #207                // Field L$2:Ljava/lang/Object;
+      1108: checkcast     #209                // class java/lang/String
+      1111: astore        4
+      1113: aload_0
+      1114: getfield      #165                // Field L$1:Ljava/lang/Object;
+      1117: checkcast     #171                // class java/nio/file/Path
+      1120: astore_3
+      1121: aload_0
+      1122: getfield      #163                // Field L$0:Ljava/lang/Object;
+      1125: checkcast     #173                // class teksturepako/pakku/api/projects/Project
+      1128: astore_2
+      1129: aload_1
+      1130: invokestatic  #125                // Method kotlin/ResultKt.throwOnFailure:(Ljava/lang/Object;)V
+      1133: aload_1
+      1134: pop
+      1135: aload         10
+      1137: instanceof    #294                // class teksturepako/pakku/api/actions/errors/HashMismatch
+      1140: ifeq          1147
+      1143: getstatic     #137                // Field kotlin/Unit.INSTANCE:Lkotlin/Unit;
+      1146: areturn
+      1147: nop
+      1148: goto          1153
+      1151: pop
+      1152: nop
+      1153: aload_0
+      1154: getfield      #42                 // Field $$this$produce:Lkotlinx/coroutines/channels/ProducerScope;
+      1157: new           #296                // class kotlin/Triple
+      1160: dup
+      1161: aload_3
+      1162: aload_0
+      1163: getfield      #14                 // Field $projectFile:Lteksturepako/pakku/api/projects/ProjectFile;
+      1166: aload         6
+      1168: invokespecial #299                // Method kotlin/Triple."<init>":(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)V
+      1171: invokestatic  #302                // Method com/github/michaelbull/result/ResultKt.Ok:(Ljava/lang/Object;)Ljava/lang/Object;
+      1174: invokestatic  #280                // Method com/github/michaelbull/result/Result."box-impl":(Ljava/lang/Object;)Lcom/github/michaelbull/result/Result;
+      1177: aload_0
+      1178: checkcast     #248                // class kotlin/coroutines/Continuation
+      1181: aload_0
+      1182: aload_2
+      1183: invokestatic  #161                // Method kotlin/coroutines/jvm/internal/SpillingKt.nullOutSpilledVariable:(Ljava/lang/Object;)Ljava/lang/Object;
+      1186: putfield      #163                // Field L$0:Ljava/lang/Object;
+      1189: aload_0
+      1190: aload_3
+      1191: invokestatic  #161                // Method kotlin/coroutines/jvm/internal/SpillingKt.nullOutSpilledVariable:(Ljava/lang/Object;)Ljava/lang/Object;
+      1194: putfield      #165                // Field L$1:Ljava/lang/Object;
+      1197: aload_0
+      1198: aload         4
+      1200: invokestatic  #161                // Method kotlin/coroutines/jvm/internal/SpillingKt.nullOutSpilledVariable:(Ljava/lang/Object;)Ljava/lang/Object;
+      1203: putfield      #207                // Field L$2:Ljava/lang/Object;
+      1206: aload_0
+      1207: aload         5
+      1209: invokestatic  #161                // Method kotlin/coroutines/jvm/internal/SpillingKt.nullOutSpilledVariable:(Ljava/lang/Object;)Ljava/lang/Object;
+      1212: putfield      #221                // Field L$3:Ljava/lang/Object;
+      1215: aload_0
+      1216: aload         6
+      1218: invokestatic  #161                // Method kotlin/coroutines/jvm/internal/SpillingKt.nullOutSpilledVariable:(Ljava/lang/Object;)Ljava/lang/Object;
+      1221: putfield      #271                // Field L$4:Ljava/lang/Object;
+      1224: aload_0
+      1225: aconst_null
+      1226: putfield      #292                // Field L$5:Ljava/lang/Object;
+      1229: aload_0
+      1230: bipush        9
+      1232: putfield      #119                // Field label:I
+      1235: invokeinterface #286,  3          // InterfaceMethod kotlinx/coroutines/channels/ProducerScope.send:(Ljava/lang/Object;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+      1240: dup
+      1241: aload         12
+      1243: if_acmpne     1297
+      1246: aload         12
+      1248: areturn
+      1249: aload_0
+      1250: getfield      #271                // Field L$4:Ljava/lang/Object;
+      1253: checkcast     #264                // class "[B"
+      1256: astore        6
+      1258: aload_0
+      1259: getfield      #221                // Field L$3:Ljava/lang/Object;
+      1262: checkcast     #229                // class kotlinx/atomicfu/AtomicLong
+      1265: astore        5
+      1267: aload_0
+      1268: getfield      #207                // Field L$2:Ljava/lang/Object;
+      1271: checkcast     #209                // class java/lang/String
+      1274: astore        4
+      1276: aload_0
+      1277: getfield      #165                // Field L$1:Ljava/lang/Object;
+      1280: checkcast     #171                // class java/nio/file/Path
+      1283: astore_3
+      1284: aload_0
+      1285: getfield      #163                // Field L$0:Ljava/lang/Object;
+      1288: checkcast     #173                // class teksturepako/pakku/api/projects/Project
+      1291: astore_2
+      1292: aload_1
+      1293: invokestatic  #125                // Method kotlin/ResultKt.throwOnFailure:(Ljava/lang/Object;)V
+      1296: aload_1
+      1297: pop
+      1298: getstatic     #137                // Field kotlin/Unit.INSTANCE:Lkotlin/Unit;
+      1301: areturn
+      1302: new           #304                // class java/lang/IllegalStateException
+      1305: dup
+      1306: ldc_w         #306                // String call to \'resume\' before \'invoke\' with coroutine
+      1309: invokespecial #307                // Method java/lang/IllegalStateException."<init>":(Ljava/lang/String;)V
+      1312: athrow
+
+  public final kotlin.coroutines.Continuation<kotlin.Unit> create(java.lang.Object, kotlin.coroutines.Continuation<?>);
+    Code:
+         0: new           #2                  // class teksturepako/pakku/api/actions/fetch/FetchKt$fetch$2$tryFetch$fetchChannel$1$1
+         3: dup
+         4: aload_0
+         5: getfield      #14                 // Field $projectFile:Lteksturepako/pakku/api/projects/ProjectFile;
+         8: aload_0
+         9: getfield      #18                 // Field $lockFile:Lteksturepako/pakku/api/data/LockFile;
+        12: aload_0
+        13: getfield      #22                 // Field $configFile:Lteksturepako/pakku/api/data/ConfigFile;
+        16: aload_0
+        17: getfield      #26                 // Field $outputDir:Ljava/nio/file/Path;
+        20: aload_0
+        21: getfield      #30                 // Field $onError:Lkotlin/jvm/functions/Function2;
+        24: aload_0
+        25: getfield      #34                 // Field $totalBytes:Lkotlinx/atomicfu/AtomicLong;
+        28: aload_0
+        29: getfield      #38                 // Field $retryNumber:I
+        32: aload_0
+        33: getfield      #42                 // Field $$this$produce:Lkotlinx/coroutines/channels/ProducerScope;
+        36: aload_0
+        37: getfield      #45                 // Field $completedBytes:Lkotlinx/atomicfu/AtomicLong;
+        40: aload_0
+        41: getfield      #49                 // Field $onProgress:Lkotlin/jvm/functions/Function3;
+        44: aload_2
+        45: invokespecial #322                // Method "<init>":(Lteksturepako/pakku/api/projects/ProjectFile;Lteksturepako/pakku/api/data/LockFile;Lteksturepako/pakku/api/data/ConfigFile;Ljava/nio/file/Path;Lkotlin/jvm/functions/Function2;Lkotlinx/atomicfu/AtomicLong;ILkotlinx/coroutines/channels/ProducerScope;Lkotlinx/atomicfu/AtomicLong;Lkotlin/jvm/functions/Function3;Lkotlin/coroutines/Continuation;)V
+        48: checkcast     #248                // class kotlin/coroutines/Continuation
+        51: areturn
+
+  public final java.lang.Object invoke(kotlinx.coroutines.CoroutineScope, kotlin.coroutines.Continuation<? super kotlin.Unit>);
+    Code:
+         0: aload_0
+         1: aload_1
+         2: aload_2
+         3: invokevirtual #327                // Method create:(Ljava/lang/Object;Lkotlin/coroutines/Continuation;)Lkotlin/coroutines/Continuation;
+         6: checkcast     #2                  // class teksturepako/pakku/api/actions/fetch/FetchKt$fetch$2$tryFetch$fetchChannel$1$1
+         9: getstatic     #137                // Field kotlin/Unit.INSTANCE:Lkotlin/Unit;
+        12: invokevirtual #329                // Method invokeSuspend:(Ljava/lang/Object;)Ljava/lang/Object;
+        15: areturn
+
+  public java.lang.Object invoke(java.lang.Object, java.lang.Object);
+    Code:
+         0: aload_0
+         1: aload_1
+         2: checkcast     #334                // class kotlinx/coroutines/CoroutineScope
+         5: aload_2
+         6: checkcast     #248                // class kotlin/coroutines/Continuation
+         9: invokevirtual #336                // Method invoke:(Lkotlinx/coroutines/CoroutineScope;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+        12: areturn
+}

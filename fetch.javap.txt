@@ -1,0 +1,160 @@
+﻿Picked up JAVA_TOOL_OPTIONS: -Duser.language=en
+Compiled from "Fetch.kt"
+public final class teksturepako.pakku.api.actions.fetch.FetchKt {
+  public static final java.util.List<com.github.michaelbull.result.Result<teksturepako.pakku.api.projects.ProjectFile, teksturepako.pakku.api.actions.errors.ActionError>> retrieveProjectFiles(teksturepako.pakku.api.data.LockFile, java.util.List<? extends teksturepako.pakku.api.platforms.Provider>, java.util.Set<? extends teksturepako.pakku.api.overrides.OverrideType>);
+    Code:
+         0: aload_0
+         1: ldc           #11                 // String lockFile
+         3: invokestatic  #17                 // Method kotlin/jvm/internal/Intrinsics.checkNotNullParameter:(Ljava/lang/Object;Ljava/lang/String;)V
+         6: aload_1
+         7: ldc           #19                 // String providers
+         9: invokestatic  #17                 // Method kotlin/jvm/internal/Intrinsics.checkNotNullParameter:(Ljava/lang/Object;Ljava/lang/String;)V
+        12: aload_0
+        13: invokevirtual #25                 // Method teksturepako/pakku/api/data/LockFile.getAllProjects:()Ljava/util/List;
+        16: checkcast     #27                 // class java/lang/Iterable
+        19: astore_3
+        20: iconst_0
+        21: istore        4
+        23: aload_3
+        24: astore        5
+        26: new           #29                 // class java/util/ArrayList
+        29: dup
+        30: invokespecial #33                 // Method java/util/ArrayList."<init>":()V
+        33: checkcast     #35                 // class java/util/Collection
+        36: astore        6
+        38: iconst_0
+        39: istore        7
+        41: aload         5
+        43: astore        8
+        45: iconst_0
+        46: istore        9
+        48: aload         8
+        50: invokeinterface #39,  1           // InterfaceMethod java/lang/Iterable.iterator:()Ljava/util/Iterator;
+        55: astore        10
+        57: aload         10
+        59: invokeinterface #45,  1           // InterfaceMethod java/util/Iterator.hasNext:()Z
+        64: ifeq          185
+        67: aload         10
+        69: invokeinterface #49,  1           // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+        74: astore        11
+        76: aload         11
+        78: astore        12
+        80: iconst_0
+        81: istore        13
+        83: aload         12
+        85: checkcast     #51                 // class teksturepako/pakku/api/projects/Project
+        88: astore        14
+        90: iconst_0
+        91: istore        15
+        93: aload_2
+        94: ifnull        118
+        97: aload_2
+        98: getstatic     #57                 // Field teksturepako/pakku/api/overrides/OverrideType.Companion:Lteksturepako/pakku/api/overrides/OverrideType$Companion;
+       101: aload         14
+       103: invokevirtual #63                 // Method teksturepako/pakku/api/overrides/OverrideType$Companion.fromProject:(Lteksturepako/pakku/api/projects/Project;)Lteksturepako/pakku/api/overrides/OverrideType;
+       106: invokeinterface #69,  2           // InterfaceMethod java/util/Set.contains:(Ljava/lang/Object;)Z
+       111: ifne          118
+       114: aconst_null
+       115: goto          158
+       118: aload         14
+       120: aload_1
+       121: checkcast     #35                 // class java/util/Collection
+       124: invokevirtual #73                 // Method teksturepako/pakku/api/projects/Project.getLatestFile:(Ljava/util/Collection;)Lteksturepako/pakku/api/projects/ProjectFile;
+       127: astore        16
+       129: aload         16
+       131: dup
+       132: ifnonnull     152
+       135: pop
+       136: new           #75                 // class teksturepako/pakku/api/actions/errors/NoFiles
+       139: dup
+       140: aload         14
+       142: aload_0
+       143: invokespecial #78                 // Method teksturepako/pakku/api/actions/errors/NoFiles."<init>":(Lteksturepako/pakku/api/projects/Project;Lteksturepako/pakku/api/data/LockFile;)V
+       146: invokestatic  #84                 // Method com/github/michaelbull/result/ResultKt.Err:(Ljava/lang/Object;)Ljava/lang/Object;
+       149: goto          155
+       152: invokestatic  #87                 // Method com/github/michaelbull/result/ResultKt.Ok:(Ljava/lang/Object;)Ljava/lang/Object;
+       155: invokestatic  #93                 // Method com/github/michaelbull/result/Result."box-impl":(Ljava/lang/Object;)Lcom/github/michaelbull/result/Result;
+       158: dup
+       159: ifnull        180
+       162: astore        17
+       164: iconst_0
+       165: istore        18
+       167: aload         6
+       169: aload         17
+       171: invokeinterface #96,  2           // InterfaceMethod java/util/Collection.add:(Ljava/lang/Object;)Z
+       176: pop
+       177: goto          181
+       180: pop
+       181: nop
+       182: goto          57
+       185: nop
+       186: aload         6
+       188: checkcast     #98                 // class java/util/List
+       191: nop
+       192: areturn
+
+  public static java.util.List retrieveProjectFiles$default(teksturepako.pakku.api.data.LockFile, java.util.List, java.util.Set, int, java.lang.Object);
+    Code:
+         0: iload_3
+         1: iconst_4
+         2: iand
+         3: ifeq          8
+         6: aconst_null
+         7: astore_2
+         8: aload_0
+         9: aload_1
+        10: aload_2
+        11: invokestatic  #129                // Method retrieveProjectFiles:(Lteksturepako/pakku/api/data/LockFile;Ljava/util/List;Ljava/util/Set;)Ljava/util/List;
+        14: areturn
+
+  public static final java.lang.Object fetch(java.util.List<teksturepako.pakku.api.projects.ProjectFile>, kotlin.jvm.functions.Function2<? super teksturepako.pakku.api.actions.errors.ActionError, ? super kotlin.coroutines.Continuation<? super kotlin.Unit>, ? extends java.lang.Object>, kotlin.jvm.functions.Function3<? super java.lang.Long, ? super java.lang.Long, ? super kotlin.coroutines.Continuation<? super kotlin.Unit>, ? extends java.lang.Object>, kotlin.jvm.functions.Function3<? super java.nio.file.Path, ? super teksturepako.pakku.api.projects.ProjectFile, ? super kotlin.coroutines.Continuation<? super kotlin.Unit>, ? extends java.lang.Object>, teksturepako.pakku.api.data.LockFile, teksturepako.pakku.api.data.ConfigFile, java.lang.Integer, java.nio.file.Path, kotlin.coroutines.Continuation<? super kotlinx.coroutines.Job>);
+    Code:
+         0: new           #134                // class teksturepako/pakku/api/actions/fetch/FetchKt$fetch$2
+         3: dup
+         4: aload_0
+         5: aload         6
+         7: aload         4
+         9: aload         5
+        11: aload         7
+        13: aload_1
+        14: aload_2
+        15: aload_3
+        16: aconst_null
+        17: invokespecial #137                // Method teksturepako/pakku/api/actions/fetch/FetchKt$fetch$2."<init>":(Ljava/util/List;Ljava/lang/Integer;Lteksturepako/pakku/api/data/LockFile;Lteksturepako/pakku/api/data/ConfigFile;Ljava/nio/file/Path;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function3;Lkotlin/jvm/functions/Function3;Lkotlin/coroutines/Continuation;)V
+        20: checkcast     #139                // class kotlin/jvm/functions/Function2
+        23: aload         8
+        25: invokestatic  #145                // Method kotlinx/coroutines/CoroutineScopeKt.coroutineScope:(Lkotlin/jvm/functions/Function2;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+        28: areturn
+
+  public static java.lang.Object fetch$default(java.util.List, kotlin.jvm.functions.Function2, kotlin.jvm.functions.Function3, kotlin.jvm.functions.Function3, teksturepako.pakku.api.data.LockFile, teksturepako.pakku.api.data.ConfigFile, java.lang.Integer, java.nio.file.Path, kotlin.coroutines.Continuation, int, java.lang.Object);
+    Code:
+         0: iload         9
+         2: bipush        32
+         4: iand
+         5: ifeq          11
+         8: aconst_null
+         9: astore        6
+        11: iload         9
+        13: bipush        64
+        15: iand
+        16: ifeq          37
+        19: invokestatic  #167                // Method teksturepako/pakku/api/data/WorkingPathKt.getWorkingPath:()Ljava/lang/String;
+        22: iconst_0
+        23: anewarray     #169                // class java/lang/String
+        26: invokestatic  #175                // Method java/nio/file/Paths.get:(Ljava/lang/String;[Ljava/lang/String;)Ljava/nio/file/Path;
+        29: dup
+        30: ldc           #177                // String get(...)
+        32: invokestatic  #180                // Method kotlin/jvm/internal/Intrinsics.checkNotNullExpressionValue:(Ljava/lang/Object;Ljava/lang/String;)V
+        35: astore        7
+        37: aload_0
+        38: aload_1
+        39: aload_2
+        40: aload_3
+        41: aload         4
+        43: aload         5
+        45: aload         6
+        47: aload         7
+        49: aload         8
+        51: invokestatic  #182                // Method fetch:(Ljava/util/List;Lkotlin/jvm/functions/Function2;Lkotlin/jvm/functions/Function3;Lkotlin/jvm/functions/Function3;Lteksturepako/pakku/api/data/LockFile;Lteksturepako/pakku/api/data/ConfigFile;Ljava/lang/Integer;Ljava/nio/file/Path;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+        54: areturn
+}

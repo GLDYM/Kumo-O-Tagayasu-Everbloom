@@ -1,0 +1,249 @@
+﻿Picked up JAVA_TOOL_OPTIONS: -Duser.language=en
+Compiled from "ActionError.kt"
+public abstract class teksturepako.pakku.api.actions.errors.ActionError {
+  private final teksturepako.pakku.api.actions.errors.ErrorSeverity severity;
+
+  public teksturepako.pakku.api.actions.errors.ActionError();
+    Code:
+         0: aload_0
+         1: invokespecial #8                  // Method java/lang/Object."<init>":()V
+         4: aload_0
+         5: getstatic     #14                 // Field teksturepako/pakku/api/actions/errors/ErrorSeverity.ERROR:Lteksturepako/pakku/api/actions/errors/ErrorSeverity;
+         8: putfield      #17                 // Field severity:Lteksturepako/pakku/api/actions/errors/ErrorSeverity;
+        11: return
+
+  public abstract java.lang.String getRawMessage();
+
+  public teksturepako.pakku.api.actions.errors.ErrorSeverity getSeverity();
+    Code:
+         0: aload_0
+         1: getfield      #17                 // Field severity:Lteksturepako/pakku/api/actions/errors/ErrorSeverity;
+         4: areturn
+
+  public java.lang.String message(java.lang.String);
+    Code:
+         0: aload_1
+         1: ldc           #28                 // String arg
+         3: invokestatic  #34                 // Method kotlin/jvm/internal/Intrinsics.checkNotNullParameter:(Ljava/lang/Object;Ljava/lang/String;)V
+         6: aload_0
+         7: invokevirtual #36                 // Method getRawMessage:()Ljava/lang/String;
+        10: areturn
+
+  public static java.lang.String message$default(teksturepako.pakku.api.actions.errors.ActionError, java.lang.String, int, java.lang.Object);
+    Code:
+         0: aload_3
+         1: ifnull        14
+         4: new           #41                 // class java/lang/UnsupportedOperationException
+         7: dup
+         8: ldc           #43                 // String Super calls with default arguments not supported in this target, function: message
+        10: invokespecial #46                 // Method java/lang/UnsupportedOperationException."<init>":(Ljava/lang/String;)V
+        13: athrow
+        14: iload_2
+        15: iconst_1
+        16: iand
+        17: ifeq          23
+        20: ldc           #48                 // String
+        22: astore_1
+        23: aload_0
+        24: aload_1
+        25: invokevirtual #50                 // Method message:(Ljava/lang/String;)Ljava/lang/String;
+        28: areturn
+
+  protected final java.lang.String message(java.lang.Object[], boolean, int);
+    Code:
+         0: aload_1
+         1: ldc           #53                 // String args
+         3: invokestatic  #34                 // Method kotlin/jvm/internal/Intrinsics.checkNotNullParameter:(Ljava/lang/Object;Ljava/lang/String;)V
+         6: iload_2
+         7: ifeq          34
+        10: aload_1
+        11: ldc           #55                 // String \n
+        13: checkcast     #57                 // class java/lang/CharSequence
+        16: aconst_null
+        17: aconst_null
+        18: iconst_0
+        19: aconst_null
+        20: invokedynamic #76,  0             // InvokeDynamic #0:invoke:()Lkotlin/jvm/functions/Function1;
+        25: bipush        30
+        27: aconst_null
+        28: invokestatic  #82                 // Method kotlin/collections/ArraysKt.joinToString$default:([Ljava/lang/Object;Ljava/lang/CharSequence;Ljava/lang/CharSequence;Ljava/lang/CharSequence;ILjava/lang/CharSequence;Lkotlin/jvm/functions/Function1;ILjava/lang/Object;)Ljava/lang/String;
+        31: goto          55
+        34: aload_1
+        35: ldc           #48                 // String
+        37: checkcast     #57                 // class java/lang/CharSequence
+        40: aconst_null
+        41: aconst_null
+        42: iconst_0
+        43: aconst_null
+        44: invokedynamic #87,  0             // InvokeDynamic #1:invoke:()Lkotlin/jvm/functions/Function1;
+        49: bipush        30
+        51: aconst_null
+        52: invokestatic  #82                 // Method kotlin/collections/ArraysKt.joinToString$default:([Ljava/lang/Object;Ljava/lang/CharSequence;Ljava/lang/CharSequence;Ljava/lang/CharSequence;ILjava/lang/CharSequence;Lkotlin/jvm/functions/Function1;ILjava/lang/Object;)Ljava/lang/String;
+        55: astore        4
+        57: aload         4
+        59: checkcast     #57                 // class java/lang/CharSequence
+        62: iconst_1
+        63: anewarray     #89                 // class java/lang/String
+        66: astore        5
+        68: aload         5
+        70: iconst_0
+        71: ldc           #55                 // String \n
+        73: aastore
+        74: aload         5
+        76: iconst_0
+        77: iconst_0
+        78: bipush        6
+        80: aconst_null
+        81: invokestatic  #95                 // Method kotlin/text/StringsKt.split$default:(Ljava/lang/CharSequence;[Ljava/lang/String;ZIILjava/lang/Object;)Ljava/util/List;
+        84: checkcast     #97                 // class java/lang/Iterable
+        87: ldc           #55                 // String \n
+        89: checkcast     #57                 // class java/lang/CharSequence
+        92: aconst_null
+        93: aconst_null
+        94: iconst_0
+        95: aconst_null
+        96: iload_3
+        97: invokedynamic #107,  0            // InvokeDynamic #2:invoke:(I)Lkotlin/jvm/functions/Function1;
+       102: bipush        30
+       104: aconst_null
+       105: invokestatic  #112                // Method kotlin/collections/CollectionsKt.joinToString$default:(Ljava/lang/Iterable;Ljava/lang/CharSequence;Ljava/lang/CharSequence;Ljava/lang/CharSequence;ILjava/lang/CharSequence;Lkotlin/jvm/functions/Function1;ILjava/lang/Object;)Ljava/lang/String;
+       108: areturn
+
+  public static java.lang.String message$default(teksturepako.pakku.api.actions.errors.ActionError, java.lang.Object[], boolean, int, int, java.lang.Object);
+    Code:
+         0: aload         5
+         2: ifnull        15
+         5: new           #41                 // class java/lang/UnsupportedOperationException
+         8: dup
+         9: ldc           #43                 // String Super calls with default arguments not supported in this target, function: message
+        11: invokespecial #46                 // Method java/lang/UnsupportedOperationException."<init>":(Ljava/lang/String;)V
+        14: athrow
+        15: iload         4
+        17: iconst_2
+        18: iand
+        19: ifeq          24
+        22: iconst_0
+        23: istore_2
+        24: iload         4
+        26: iconst_4
+        27: iand
+        28: ifeq          33
+        31: iconst_0
+        32: istore_3
+        33: aload_0
+        34: aload_1
+        35: iload_2
+        36: iload_3
+        37: invokevirtual #121                // Method message:([Ljava/lang/Object;ZI)Ljava/lang/String;
+        40: areturn
+
+  public java.lang.String shortMessage(java.lang.String);
+    Code:
+         0: aload_1
+         1: ldc           #28                 // String arg
+         3: invokestatic  #34                 // Method kotlin/jvm/internal/Intrinsics.checkNotNullParameter:(Ljava/lang/Object;Ljava/lang/String;)V
+         6: aconst_null
+         7: areturn
+
+  public static java.lang.String shortMessage$default(teksturepako.pakku.api.actions.errors.ActionError, java.lang.String, int, java.lang.Object);
+    Code:
+         0: aload_3
+         1: ifnull        14
+         4: new           #41                 // class java/lang/UnsupportedOperationException
+         7: dup
+         8: ldc           #126                // String Super calls with default arguments not supported in this target, function: shortMessage
+        10: invokespecial #46                 // Method java/lang/UnsupportedOperationException."<init>":(Ljava/lang/String;)V
+        13: athrow
+        14: iload_2
+        15: iconst_1
+        16: iand
+        17: ifeq          23
+        20: ldc           #48                 // String
+        22: astore_1
+        23: aload_0
+        24: aload_1
+        25: invokevirtual #128                // Method shortMessage:(Ljava/lang/String;)Ljava/lang/String;
+        28: areturn
+
+  protected final java.lang.String optionalArg(java.lang.Object);
+    Code:
+         0: aload_1
+         1: ifnull        31
+         4: new           #132                // class java/lang/StringBuilder
+         7: dup
+         8: invokespecial #133                // Method java/lang/StringBuilder."<init>":()V
+        11: ldc           #135                // String  \'
+        13: invokevirtual #139                // Method java/lang/StringBuilder.append:(Ljava/lang/String;)Ljava/lang/StringBuilder;
+        16: aload_1
+        17: invokevirtual #142                // Method java/lang/StringBuilder.append:(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+        20: bipush        39
+        22: invokevirtual #145                // Method java/lang/StringBuilder.append:(C)Ljava/lang/StringBuilder;
+        25: invokevirtual #148                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+        28: goto          33
+        31: ldc           #48                 // String
+        33: areturn
+
+  public final <T> T onError(kotlin.jvm.functions.Function1<? super teksturepako.pakku.api.actions.errors.ActionError, ? extends T>);
+    Code:
+         0: aload_1
+         1: ldc           #154                // String action
+         3: invokestatic  #34                 // Method kotlin/jvm/internal/Intrinsics.checkNotNullParameter:(Ljava/lang/Object;Ljava/lang/String;)V
+         6: iconst_0
+         7: istore_2
+         8: aload_1
+         9: aload_0
+        10: invokeinterface #158,  2          // InterfaceMethod kotlin/jvm/functions/Function1.invoke:(Ljava/lang/Object;)Ljava/lang/Object;
+        15: areturn
+
+  private static final java.lang.CharSequence message$lambda$0(java.lang.Object);
+    Code:
+         0: aload_0
+         1: dup
+         2: ifnull        18
+         5: invokevirtual #161                // Method java/lang/Object.toString:()Ljava/lang/String;
+         8: dup
+         9: ifnull        18
+        12: checkcast     #57                 // class java/lang/CharSequence
+        15: goto          24
+        18: pop
+        19: ldc           #48                 // String
+        21: checkcast     #57                 // class java/lang/CharSequence
+        24: areturn
+
+  private static final java.lang.CharSequence message$lambda$1(java.lang.Object);
+    Code:
+         0: aload_0
+         1: astore_1
+         2: aload_1
+         3: ifnonnull     14
+         6: ldc           #48                 // String
+         8: checkcast     #57                 // class java/lang/CharSequence
+        11: goto          50
+        14: aload_1
+        15: instanceof    #89                 // class java/lang/String
+        18: ifeq          28
+        21: aload_0
+        22: checkcast     #57                 // class java/lang/CharSequence
+        25: goto          50
+        28: new           #132                // class java/lang/StringBuilder
+        31: dup
+        32: invokespecial #133                // Method java/lang/StringBuilder."<init>":()V
+        35: aload_0
+        36: invokevirtual #142                // Method java/lang/StringBuilder.append:(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+        39: bipush        32
+        41: invokevirtual #145                // Method java/lang/StringBuilder.append:(C)Ljava/lang/StringBuilder;
+        44: invokevirtual #148                // Method java/lang/StringBuilder.toString:()Ljava/lang/String;
+        47: checkcast     #57                 // class java/lang/CharSequence
+        50: areturn
+
+  private static final java.lang.CharSequence message$lambda$2(int, java.lang.String);
+    Code:
+         0: aload_1
+         1: ldc           #163                // String it
+         3: invokestatic  #34                 // Method kotlin/jvm/internal/Intrinsics.checkNotNullParameter:(Ljava/lang/Object;Ljava/lang/String;)V
+         6: aload_1
+         7: iload_0
+         8: invokestatic  #168                // Method teksturepako/pakku/cli/ui/MsgKt.offset:(Ljava/lang/String;I)Ljava/lang/String;
+        11: checkcast     #57                 // class java/lang/CharSequence
+        14: areturn
+}
