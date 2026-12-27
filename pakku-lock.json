@@ -785,57 +785,6 @@
             ]
         },
         {
-            "pakku_id": "7C1QbdoShQWwa2yV",
-            "pakku_links": [
-                "NgavdJOLJvrm1mFR",
-                "W5ub0QpYjoBhnwIn",
-                "zqcVv0YdLbJBS5LM",
-                "Vy12xXWcFO1oKyQL",
-                "fojr8FOlDBshRPou",
-                "GMKfnhLBwWjmy8Nr"
-            ],
-            "type": "MOD",
-            "slug": {
-                "curseforge": "arcane-kinetics"
-            },
-            "name": {
-                "curseforge": "Arcane Kinetics"
-            },
-            "id": {
-                "curseforge": "1773802"
-            },
-            "files": [
-                {
-                    "type": "curseforge",
-                    "file_name": "create-spellbook-1.21.1-neoforge-0.5.0.jar",
-                    "mc_versions": [
-                        "1.21.1"
-                    ],
-                    "loaders": [
-                        "neoforge"
-                    ],
-                    "release_type": "beta",
-                    "url": "https://edge.forgecdn.net/files/9571/646/create-spellbook-1.21.1-neoforge-0.5.0.jar",
-                    "id": "9571646",
-                    "parent_id": "1773802",
-                    "hashes": {
-                        "sha1": "e0207de0368d6bc22fb0a16960fdca713fc83029",
-                        "md5": "2fc311f46542684a0c0da8ceb65d0d8e"
-                    },
-                    "required_dependencies": [
-                        "855414",
-                        "658587",
-                        "388172",
-                        "328085",
-                        "1492763",
-                        "309927"
-                    ],
-                    "size": 936436,
-                    "date_published": "2026-11-12T09:12:58.567Z"
-                }
-            ]
-        },
-        {
             "pakku_id": "CIPyh8404K79xcNY",
             "type": "MOD",
             "side": "BOTH",
@@ -5117,24 +5066,24 @@
             ]
         },
         {
-            "pakku_id": "fvgk5zqLuYbuCibt",
+            "pakku_id": "sKkBRpt1BcKZmvFr",
             "pakku_links": [
                 "Vy12xXWcFO1oKyQL"
             ],
             "type": "MOD",
             "slug": {
-                "curseforge": "create-meowchanics"
+                "curseforge": "create-memoize"
             },
             "name": {
-                "curseforge": "Create: Meowchanics"
+                "curseforge": "Create: Memoize"
             },
             "id": {
-                "curseforge": "1645794"
+                "curseforge": "1866968"
             },
             "files": [
                 {
                     "type": "curseforge",
-                    "file_name": "create-meowchanics-2.3.4-neoforge-1.21.1.jar",
+                    "file_name": "create_memoize-neoforge-1.21.1-0.1.0.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -5142,18 +5091,18 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/9731/190/create-meowchanics-2.3.4-neoforge-1.21.1.jar",
-                    "id": "9731190",
-                    "parent_id": "1645794",
+                    "url": "https://edge.forgecdn.net/files/10628/592/create_memoize-neoforge-1.21.1-0.1.0.jar",
+                    "id": "10628592",
+                    "parent_id": "1866968",
                     "hashes": {
-                        "sha1": "0fc9b925288996fccbb74e2adb42e151a06edfd0",
-                        "md5": "87ca481e7dc63473668e6fc9dee9e064"
+                        "sha1": "7c43f2262668dc09216e8e5b2067246a65a78fef",
+                        "md5": "b4c4a2afff47aba23198ba3a05b69e97"
                     },
                     "required_dependencies": [
                         "328085"
                     ],
-                    "size": 12277567,
-                    "date_published": "2026-11-21T11:19:24.740Z"
+                    "size": 635504,
+                    "date_published": "2026-12-26T16:44:18.397Z"
                 }
             ]
         },
@@ -5754,6 +5703,47 @@
                     ],
                     "size": 487057,
                     "date_published": "2026-11-23T02:48:58.763Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "9HGYAJ7EnBYd3QV0",
+            "pakku_links": [
+                "Vy12xXWcFO1oKyQL"
+            ],
+            "type": "MOD",
+            "slug": {
+                "curseforge": "create-schematic-fix"
+            },
+            "name": {
+                "curseforge": "Create: Schematic Fix"
+            },
+            "id": {
+                "curseforge": "1881197"
+            },
+            "files": [
+                {
+                    "type": "curseforge",
+                    "file_name": "create_schematic_fix-neoforge-1.21.1-0.1.5.jar",
+                    "mc_versions": [
+                        "1.21.1"
+                    ],
+                    "loaders": [
+                        "neoforge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/10618/740/create_schematic_fix-neoforge-1.21.1-0.1.5.jar",
+                    "id": "10618740",
+                    "parent_id": "1881197",
+                    "hashes": {
+                        "sha1": "de6b98f9298e32c62fe2efb5fb2332175c62a0c6",
+                        "md5": "b4c1fd72a0c66ecdebc442e3395eb93d"
+                    },
+                    "required_dependencies": [
+                        "328085"
+                    ],
+                    "size": 695223,
+                    "date_published": "2026-12-26T08:05:41.977Z"
                 }
             ]
         },
@@ -8623,6 +8613,7 @@
                 "curseforge": "1142875",
                 "modrinth": "4Rh1Mobu"
             },
+            "update_strategy": "NONE",
             "files": [
                 {
                     "type": "modrinth",
@@ -9872,6 +9863,7 @@
             "id": {
                 "curseforge": "455508"
             },
+            "update_strategy": "NONE",
             "files": [
                 {
                     "type": "curseforge",
@@ -13584,22 +13576,24 @@
             ]
         },
         {
-            "pakku_id": "iENPxo0dcPOpk0Xe",
+            "pakku_id": "ewCTBR3rXZE3tAmf",
+            "pakku_links": [
+                "w8VMIT3fg8gpBkun"
+            ],
             "type": "MOD",
-            "side": "BOTH",
             "slug": {
-                "modrinth": "minopp"
+                "curseforge": "mino-classic"
             },
             "name": {
-                "modrinth": "Mino++"
+                "curseforge": "Mino++ Classic"
             },
             "id": {
-                "modrinth": "4QitwNm0"
+                "curseforge": "1800466"
             },
             "files": [
                 {
-                    "type": "modrinth",
-                    "file_name": "minopp-1.5.0+1.21.1-neoforge.jar",
+                    "type": "curseforge",
+                    "file_name": "minopp-neoforge-1.21.1-1.3.0.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -13607,18 +13601,18 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/4QitwNm0/versions/TcPBp8ux/minopp-1.5.0+1.21.1-neoforge.jar",
-                    "id": "TcPBp8ux",
-                    "parent_id": "4QitwNm0",
+                    "url": "https://edge.forgecdn.net/files/10082/595/minopp-neoforge-1.21.1-1.3.0.jar",
+                    "id": "10082595",
+                    "parent_id": "1800466",
                     "hashes": {
-                        "sha512": "afe063f795df4d4a9225fac0bc3756e2f5740d98229f91dd56861acd9c4e767297f1f3208d490d4bd279225642db8511b46bed8d02df55c4e62da754d6273ccc",
-                        "sha1": "f72d4a68ec71a558e277db5fb03458c08dc40aa9"
+                        "sha1": "9c08502fb39b2a659fc0c2b31a27144d422233ae",
+                        "md5": "19c05d50114a76c9dde00fed432f6d96"
                     },
                     "required_dependencies": [
-                        "1eAoo2KR"
+                        "667299"
                     ],
-                    "size": 435836,
-                    "date_published": "2026-11-14T16:25:08.110760Z"
+                    "size": 4508106,
+                    "date_published": "2026-12-06T11:11:14.057Z"
                 }
             ]
         },
@@ -15317,6 +15311,42 @@
             ]
         },
         {
+            "pakku_id": "CLXO9iTNnP9N2E9q",
+            "type": "MOD",
+            "slug": {
+                "curseforge": "pigmee-craft"
+            },
+            "name": {
+                "curseforge": "Pigmee-Craft"
+            },
+            "id": {
+                "curseforge": "1860940"
+            },
+            "files": [
+                {
+                    "type": "curseforge",
+                    "file_name": "pigmee-craft-1.1.1-mc1.21.1-neoforge.jar",
+                    "mc_versions": [
+                        "1.21.1"
+                    ],
+                    "loaders": [
+                        "neoforge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/10358/684/pigmee-craft-1.1.1-mc1.21.1-neoforge.jar",
+                    "id": "10358684",
+                    "parent_id": "1860940",
+                    "hashes": {
+                        "sha1": "e10820982615ebc0d9aff7553568fe07eef521e9",
+                        "md5": "451804c76f9d0fe85999292f6f2a1bd3"
+                    },
+                    "required_dependencies": [],
+                    "size": 1218713,
+                    "date_published": "2026-12-16T16:20:35.200Z"
+                }
+            ]
+        },
+        {
             "pakku_id": "W24jQYuAQSADQRlb",
             "type": "MOD",
             "side": "BOTH",
@@ -15845,6 +15875,42 @@
             ]
         },
         {
+            "pakku_id": "Ss5JCrHDq6x8fQdb",
+            "type": "MOD",
+            "slug": {
+                "curseforge": "quit-or-not-reborn"
+            },
+            "name": {
+                "curseforge": "Quit or Not Reborn"
+            },
+            "id": {
+                "curseforge": "1822756"
+            },
+            "files": [
+                {
+                    "type": "curseforge",
+                    "file_name": "quitornot_reborn-1.1.0.jar",
+                    "mc_versions": [
+                        "1.21.1"
+                    ],
+                    "loaders": [
+                        "neoforge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://edge.forgecdn.net/files/10463/849/quitornot_reborn-1.1.0.jar",
+                    "id": "10463849",
+                    "parent_id": "1822756",
+                    "hashes": {
+                        "sha1": "4770b34cc503f6c694017d5e5ad778f769500ec5",
+                        "md5": "56d2774e00808a8804e725a56b10c167"
+                    },
+                    "required_dependencies": [],
+                    "size": 55380,
+                    "date_published": "2026-12-20T08:39:41.757Z"
+                }
+            ]
+        },
+        {
             "pakku_id": "CxCctqgRIDibEmWm",
             "type": "MOD",
             "side": "CLIENT",
@@ -15941,6 +16007,7 @@
             "id": {
                 "curseforge": "511319"
             },
+            "update_strategy": "NONE",
             "files": [
                 {
                     "type": "curseforge",
@@ -17109,6 +17176,7 @@
             "id": {
                 "curseforge": "394468"
             },
+            "update_strategy": "NONE",
             "files": [
                 {
                     "type": "curseforge",
@@ -17232,6 +17300,7 @@
             "id": {
                 "curseforge": "447673"
             },
+            "update_strategy": "NONE",
             "files": [
                 {
                     "type": "curseforge",
