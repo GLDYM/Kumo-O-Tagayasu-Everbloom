@@ -8599,51 +8599,60 @@
                 "curseforge": "1142875",
                 "modrinth": "4Rh1Mobu"
             },
-            "update_strategy": "NONE",
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "flerovium-neoforge-1.21.1-1.2.0-all.jar",
+                    "file_name": "flerovium-neoforge-1.21.1-1.2.1-all.jar",
                     "mc_versions": [
+                        "1.21.11",
+                        "1.21.10",
+                        "1.21.9",
+                        "1.21.8",
+                        "1.21.7",
+                        "1.21.6",
+                        "1.21.5",
+                        "1.21.4",
+                        "1.21.3",
+                        "1.21.2",
                         "1.21.1"
                     ],
                     "loaders": [
                         "neoforge"
                     ],
-                    "release_type": "alpha",
-                    "url": "https://cdn.modrinth.com/data/4Rh1Mobu/versions/PHD5rYo3/flerovium-neoforge-1.21.1-1.2.0-all.jar",
-                    "id": "PHD5rYo3",
+                    "release_type": "beta",
+                    "url": "https://cdn.modrinth.com/data/4Rh1Mobu/versions/Qb7RuLp3/flerovium-neoforge-1.21.1-1.2.1-all.jar",
+                    "id": "Qb7RuLp3",
                     "parent_id": "4Rh1Mobu",
                     "hashes": {
-                        "sha512": "b19e348d01ab4c059b5a5277b4e7caea828a9e2e7d49871ae3a0c495d76a473865126fa6a10a6044f67742221fb3dd1ff25fffc0c85eacac8a52a95adc37824f",
-                        "sha1": "09917774048af0ebf7f4d2293f281bfcd3df2fdb"
+                        "sha512": "b9528b75ee30b589c8955426e45370486865a213dd68ad8d97464e77a80f41a2bddec2c24f3e21a873b84a6f5da78062b45c044e65b3f2cf7c5523170963b365",
+                        "sha1": "d2b939556fec04a6da6e517a5e857e6dabe9e364"
                     },
                     "required_dependencies": [],
-                    "size": 194016,
-                    "date_published": "2026-09-26T06:26:06.524787Z"
+                    "size": 194063,
+                    "date_published": "2026-11-25T14:16:57.869812Z"
                 },
                 {
                     "type": "curseforge",
-                    "file_name": "flerovium-neoforge-1.21.1-1.2.0-all.jar",
+                    "file_name": "flerovium-neoforge-1.21.1-1.2.1-all.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
                     "loaders": [
                         "neoforge"
                     ],
-                    "release_type": "alpha",
-                    "url": "https://edge.forgecdn.net/files/8978/392/flerovium-neoforge-1.21.1-1.2.0-all.jar",
-                    "id": "8978392",
+                    "release_type": "beta",
+                    "url": "https://edge.forgecdn.net/files/9810/57/flerovium-neoforge-1.21.1-1.2.1-all.jar",
+                    "id": "9810057",
                     "parent_id": "1142875",
                     "hashes": {
-                        "sha1": "09917774048af0ebf7f4d2293f281bfcd3df2fdb",
-                        "md5": "4eb644418af0a0e1ac2d23e5c3eb8908"
+                        "sha1": "d2b939556fec04a6da6e517a5e857e6dabe9e364",
+                        "md5": "bad80f1720829d23fecd043d8498044c"
                     },
                     "required_dependencies": [
                         "394468"
                     ],
-                    "size": 194016,
-                    "date_published": "2026-09-26T06:24:58.100Z"
+                    "size": 194063,
+                    "date_published": "2026-11-25T14:16:14.763Z"
                 }
             ]
         },
@@ -17157,7 +17166,7 @@
             "files": [
                 {
                     "type": "curseforge",
-                    "file_name": "sodium-neoforge-0.8.13+mc1.21.1.jar",
+                    "file_name": "sodium-neoforge-0.8.15-mc1.21.1.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -17165,16 +17174,16 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/8756/580/sodium-neoforge-0.8.13+mc1.21.1.jar",
-                    "id": "8756580",
+                    "url": "https://edge.forgecdn.net/files/10139/633/sodium-neoforge-0.8.15-mc1.21.1.jar",
+                    "id": "10139633",
                     "parent_id": "394468",
                     "hashes": {
-                        "sha1": "1757289be21ed18db5b0d90703fa3db1b2de5693",
-                        "md5": "c2bc7287841c29e25ce553baae1700a0"
+                        "sha1": "68c5a80d9b4d9a11ff585862cc2ad4b5d44f1d2e",
+                        "md5": "9015f18e87c91e2e963d16e7890394ea"
                     },
                     "required_dependencies": [],
-                    "size": 1292934,
-                    "date_published": "2026-08-28T20:54:55.687Z"
+                    "size": 1298426,
+                    "date_published": "2026-12-08T16:07:15.407Z"
                 }
             ]
         },

@@ -378,10 +378,6 @@
             "side": "CLIENT",
             "update_strategy": "LATEST"
         },
-        "sodium-extra": {
-            "side": "CLIENT",
-            "update_strategy": "NONE"
-        },
         "mechanical-millstone": {
             "side": "BOTH"
         },
@@ -391,13 +387,9 @@
         "keymap-maintained": {
             "side": "CLIENT"
         },
-        "reeses-sodium-options": {
-            "side": "CLIENT",
-            "update_strategy": "NONE"
-        },
         "flerovium": {
             "side": "CLIENT",
-            "update_strategy": "NONE"
+            "update_strategy": "LATEST"
         },
         "create-blocks-bogies": {
             "side": "BOTH"
@@ -522,17 +514,11 @@
         "structure-layout-optimizer": {
             "side": "BOTH"
         },
-        "compixel": {
-            "update_strategy": "NONE"
-        },
         "immersive-furniture": {
             "update_strategy": "NONE"
         },
         "quit-or-not-reborn": {
             "side": "CLIENT"
-        },
-        "irisshaderS": {
-            "update_strategy": "LATEST"
         }
     }
 }
