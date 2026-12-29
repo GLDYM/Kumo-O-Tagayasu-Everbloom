@@ -276,7 +276,7 @@
         },
         "irisshaders": {
             "side": "CLIENT",
-            "update_strategy": "NONE"
+            "update_strategy": "LATEST"
         },
         "irons-spells-n-spellbooks": {
             "side": "BOTH"
@@ -376,7 +376,7 @@
         },
         "sodium": {
             "side": "CLIENT",
-            "update_strategy": "NONE"
+            "update_strategy": "LATEST"
         },
         "sodium-extra": {
             "side": "CLIENT",
@@ -530,6 +530,9 @@
         },
         "quit-or-not-reborn": {
             "side": "CLIENT"
+        },
+        "irisshaderS": {
+            "update_strategy": "LATEST"
         }
     }
 }

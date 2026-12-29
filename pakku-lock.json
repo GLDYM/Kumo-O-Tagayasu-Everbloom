@@ -9882,7 +9882,6 @@
             "id": {
                 "curseforge": "455508"
             },
-            "update_strategy": "NONE",
             "files": [
                 {
                     "type": "curseforge",
@@ -16013,49 +16012,6 @@
             ]
         },
         {
-            "pakku_id": "DmAZeR9smWeci4lV",
-            "pakku_links": [
-                "FC0RFinZh5aNtQo4"
-            ],
-            "type": "MOD",
-            "side": "CLIENT",
-            "slug": {
-                "curseforge": "reeses-sodium-options"
-            },
-            "name": {
-                "curseforge": "Reese's Sodium Options"
-            },
-            "id": {
-                "curseforge": "511319"
-            },
-            "update_strategy": "NONE",
-            "files": [
-                {
-                    "type": "curseforge",
-                    "file_name": "reeses-sodium-options-neoforge-2.2.6-mc1.21.1.jar",
-                    "mc_versions": [
-                        "1.21.1"
-                    ],
-                    "loaders": [
-                        "neoforge"
-                    ],
-                    "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/9739/754/reeses-sodium-options-neoforge-2.2.6-mc1.21.1.jar",
-                    "id": "9739754",
-                    "parent_id": "511319",
-                    "hashes": {
-                        "sha1": "2222aa3ad9aa9688b63f7640a6015467c06691c1",
-                        "md5": "d4729a79f41a700889d09b56694cc47f"
-                    },
-                    "required_dependencies": [
-                        "394468"
-                    ],
-                    "size": 266738,
-                    "date_published": "2026-11-21T20:41:52.247Z"
-                }
-            ]
-        },
-        {
             "pakku_id": "mN2d54PxgLfQFE0g",
             "type": "MOD",
             "side": "BOTH",
@@ -17198,7 +17154,6 @@
             "id": {
                 "curseforge": "394468"
             },
-            "update_strategy": "NONE",
             "files": [
                 {
                     "type": "curseforge",
@@ -17303,125 +17258,6 @@
                     "required_dependencies": [],
                     "size": 189627,
                     "date_published": "2026-08-30T11:21:05.480Z"
-                }
-            ]
-        },
-        {
-            "pakku_id": "LQYOJzBlvDbThLHO",
-            "pakku_links": [
-                "FC0RFinZh5aNtQo4"
-            ],
-            "type": "MOD",
-            "side": "CLIENT",
-            "slug": {
-                "curseforge": "sodium-extra"
-            },
-            "name": {
-                "curseforge": "Sodium Extra"
-            },
-            "id": {
-                "curseforge": "447673"
-            },
-            "update_strategy": "NONE",
-            "files": [
-                {
-                    "type": "curseforge",
-                    "file_name": "sodium-extra-neoforge-0.9.5+mc1.21.1.jar",
-                    "mc_versions": [
-                        "1.21.1"
-                    ],
-                    "loaders": [
-                        "neoforge"
-                    ],
-                    "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/9324/102/sodium-extra-neoforge-0.9.5+mc1.21.1.jar",
-                    "id": "9324102",
-                    "parent_id": "447673",
-                    "hashes": {
-                        "sha1": "6ca433df0ad08ce8413582e75dcae7619414a068",
-                        "md5": "234f34e7c863e4e95ef802910ae0d055"
-                    },
-                    "required_dependencies": [
-                        "394468"
-                    ],
-                    "size": 483373,
-                    "date_published": "2026-10-25T16:34:07.593Z"
-                }
-            ]
-        },
-        {
-            "pakku_id": "FjG1Gz0KnCGnzQKn",
-            "pakku_links": [
-                "FC0RFinZh5aNtQo4"
-            ],
-            "type": "MOD",
-            "side": "CLIENT",
-            "slug": {
-                "curseforge": "sodium-shadowy-path-blocks",
-                "modrinth": "sodium-shadowy-path-blocks"
-            },
-            "name": {
-                "curseforge": "Sodium Shadowy Path Blocks (SSPB)",
-                "modrinth": "Sodium Shadowy Path Blocks (SSPB)"
-            },
-            "id": {
-                "curseforge": "556408",
-                "modrinth": "EIa1eiMm"
-            },
-            "files": [
-                {
-                    "type": "curseforge",
-                    "file_name": "sodium-shadowy-path-blocks-neoforge-4.1.0.jar",
-                    "mc_versions": [
-                        "1.21",
-                        "1.21.4",
-                        "1.21.1",
-                        "1.21.3",
-                        "1.21.2"
-                    ],
-                    "loaders": [
-                        "neoforge"
-                    ],
-                    "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/8146/231/sodium-shadowy-path-blocks-neoforge-4.1.0.jar",
-                    "id": "8146231",
-                    "parent_id": "556408",
-                    "hashes": {
-                        "sha1": "315891dcf8459a53fe263d985073bef619c360d0",
-                        "md5": "6fcd6917317024145a1505cd0456ef00"
-                    },
-                    "required_dependencies": [
-                        "394468"
-                    ],
-                    "size": 79200,
-                    "date_published": "2026-05-25T23:28:50.977Z"
-                },
-                {
-                    "type": "modrinth",
-                    "file_name": "sodium-shadowy-path-blocks-neoforge-4.1.0.jar",
-                    "mc_versions": [
-                        "1.21",
-                        "1.21.1",
-                        "1.21.2",
-                        "1.21.3",
-                        "1.21.4"
-                    ],
-                    "loaders": [
-                        "neoforge"
-                    ],
-                    "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/EIa1eiMm/versions/FpMmigWq/sodium-shadowy-path-blocks-neoforge-4.1.0.jar",
-                    "id": "FpMmigWq",
-                    "parent_id": "EIa1eiMm",
-                    "hashes": {
-                        "sha512": "65c8cd1372201384b978bbec3a844e0fd706f9bda851bc5faf8e280a89951ae3b99b7dee2ce2434ec401e97a7cb968b829de264d2603d722faf1e6161e38841a",
-                        "sha1": "315891dcf8459a53fe263d985073bef619c360d0"
-                    },
-                    "required_dependencies": [
-                        "AANobbMI"
-                    ],
-                    "size": 79200,
-                    "date_published": "2026-05-25T23:31:42.525247Z"
                 }
             ]
         },
