@@ -8099,43 +8099,6 @@
             ]
         },
         {
-            "pakku_id": "FS0uArXJhCbbwibc",
-            "type": "MOD",
-            "side": "BOTH",
-            "slug": {
-                "curseforge": "ultimine-rewind"
-            },
-            "name": {
-                "curseforge": "FTB Ultimine Rewind"
-            },
-            "id": {
-                "curseforge": "1377018"
-            },
-            "files": [
-                {
-                    "type": "curseforge",
-                    "file_name": "ultimine_rewind-2.1.0.jar",
-                    "mc_versions": [
-                        "1.21.1"
-                    ],
-                    "loaders": [
-                        "neoforge"
-                    ],
-                    "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/8701/464/ultimine_rewind-2.1.0.jar",
-                    "id": "8701464",
-                    "parent_id": "1377018",
-                    "hashes": {
-                        "sha1": "594a50803e07b3c097227476d541350f13a41a70",
-                        "md5": "3f7d47319ae5c44620809c53d15cee55"
-                    },
-                    "required_dependencies": [],
-                    "size": 959717,
-                    "date_published": "2026-08-21T18:32:02.690Z"
-                }
-            ]
-        },
-        {
             "pakku_id": "RKQo2qhLrfXzhTlF",
             "pakku_links": [
                 "MGiLV2VIyUAua3hl",
