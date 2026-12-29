@@ -14,6 +14,9 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v6
 
+      - name: Fix malformed CurseForge CDN URLs
+        run: python3 ./.github/scripts/fix-pakku-lock-urls.py pakku-lock.json
+
       - name: Resolve release metadata
         id: meta
         run: |
