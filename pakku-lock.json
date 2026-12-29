@@ -10680,11 +10680,10 @@
             "id": {
                 "curseforge": "238222"
             },
-            "update_strategy": "NONE",
             "files": [
                 {
                     "type": "curseforge",
-                    "file_name": "jei-1.21.1-neoforge-19.64.0.455.jar",
+                    "file_name": "jei-1.21.1-neoforge-19.76.1.484.jar",
                     "mc_versions": [
                         "1.21",
                         "1.21.1"
@@ -10693,18 +10692,18 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://edge.forgecdn.net/files/9205/121/jei-1.21.1-neoforge-19.64.0.455.jar",
-                    "id": "9205121",
+                    "url": "https://edge.forgecdn.net/files/9882/346/jei-1.21.1-neoforge-19.76.1.484.jar",
+                    "id": "9882346",
                     "parent_id": "238222",
                     "hashes": {
-                        "sha1": "f6d6fc08d54c40752926b570a2220471e8c45c1a",
-                        "md5": "2c4ecde584d1ca3aec181f154a6528d0"
+                        "sha1": "fddcd847175d82282d6f406c9efa3ff1a95b71de",
+                        "md5": "b8a4a89d4b759188577967ce13f40082"
                     },
                     "required_dependencies": [
                         "1689768"
                     ],
-                    "size": 2375741,
-                    "date_published": "2026-10-16T08:32:27.660Z"
+                    "size": 7104181,
+                    "date_published": "2026-11-29T02:46:18.817Z"
                 }
             ]
         },
